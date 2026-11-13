@@ -1,8 +1,5 @@
 <div align="center">
 
-<!-- Animated Typing Header -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=true&width=900&height=95&lines=Sprint+Solutions+%7C+Production-Grade+Curriculum;8+End-to-End+Data+Science+%26+ML+Sprints;Excel+%E2%80%A2+SQL+%E2%80%A2+Python+%E2%80%A2+Power+BI+%E2%80%A2+ML+%E2%80%A2+Deep+Learning" alt="Typing SVG" /></a>
-
 <br/>
 
 <!-- Animated Wave Banner -->
