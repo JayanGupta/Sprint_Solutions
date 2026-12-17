@@ -1,58 +1,39 @@
-# Batch 04 · Sprint 5 · Goodreads books
+[Batch 04](../../../README.md#batch-04) · Sprint 05
 
-[Guide](Sprint5_PowerBI_StepByStep_Guide.md) · [Goodreads books](data/goodreads_cleaned.csv) · [Setup](../SETUP.md) · [Batch 04](../README.md)
+# Goodreads book dashboard
 
-Build an interactive reader engagement report with DAX measures.
+![Power BI](https://img.shields.io/badge/Power%20BI-16566B)
 
-## 🗺️ Visual Architecture & Workflow
-![Workflow Pipeline Diagram](images/pipeline_diagram.png)
+Help an editor compare reader engagement across genres and publication years.
 
+[Open the worked solution](Sprint5_PowerBI_StepByStep_Guide.md) · [Explore the dataset](data/goodreads_cleaned.csv)
 
-## 📋 Overview
-| Detail | Info |
-|--------|------|
-| **Self-Paced Content** | Data Dashboarding and Business Intelligence |
-| **Dataset** | `good_read.csv` (89,000+ raw books) / `goodreads_cleaned.csv` (25,000 curated books) |
-| **Tools Required** | Microsoft Power BI Desktop (Free) |
-| **Difficulty** | Beginner to Intermediate (Freshers) |
+## What you will learn
 
-## 🎯 Project Mission
-You are a **Business Intelligence Analyst at a Global Digital Publishing Platform**. Your executive leadership team wants to understand reader engagement, genre popularity, author performance, and publication trends to optimize their catalog acquisition strategy.
+- Model relationships
+- Define DAX measures
+- Build an interactive report
 
-You will build an **executive-ready, interactive Power BI Dashboard** using the Goodreads dataset.
+## Reading the data · Goodreads books
 
-## 📂 Files in This Sprint
-| File | Description |
-|------|-------------|
-| `Sprint5_PowerBI_StepByStep_Guide.md` | Complete instructor walkthrough with UI clicks, DAX formulas, and canvas design |
-| `data/goodreads_cleaned.csv` | Ready-to-load 25,000-row cleaned dataset optimized for smooth classroom performance |
-| `data/good_read.csv` | Full raw 89,000-row scraped Goodreads dataset for ETL / Power Query practice |
-| `README.md` | This file |
+- book_id identifies an edition. genre and book_format define groups.
+- rating is a score. ratings_count and reviews_count measure different types of engagement. publish_year dates the edition.
 
-## 🗂️ Dataset Columns
-| Column | Description | Type |
-|--------|-------------|------|
-| `book_id` | Unique ID of the book | Whole Number |
-| `title` | Title of the literary work | Text |
-| `author` | Primary author name | Text |
-| `rating` | Reader rating (1.00 – 5.00) | Decimal Number |
-| `ratings_count` | Total cumulative ratings | Whole Number |
-| `reviews_count` | Total textual written reviews | Whole Number |
-| `pages` | Page count | Whole Number |
-| `book_format` | Format (Paperback, Hardcover, Kindle, etc.) | Text |
-| `publish_year` | Year first published | Whole Number |
-| `genre` | Primary genre category | Text |
+## How it works
 
-## 🚀 Setup Instructions
-1. Download and install **Microsoft Power BI Desktop** (free from the Microsoft Store or powerbi.microsoft.com).
-2. Open `Sprint5_PowerBI_StepByStep_Guide.md` and follow the guided milestone instructions step by step.
-3. Import `data/goodreads_cleaned.csv` to build your interactive dashboard.
+```mermaid
+flowchart LR
+    A["Power Query"] --> B["Book and genre tables"] --> C["Relationships"] --> D["DAX measures"] --> E["Dashboard"]
+```
 
-## 📌 Key DAX Formulas Practiced
-- **Catalog Size**: `Total Books = COUNTROWS('goodreads_cleaned')`
-- **Total Star Ratings**: `Total Ratings = SUM('goodreads_cleaned'[ratings_count])`
-- **Catalog Average Rating**: `Average Rating = ROUND(AVERAGE('goodreads_cleaned'[rating]), 2)`
-- **Elite Books Ratio**: `High Rated Book % = DIVIDE(CALCULATE(COUNTROWS('goodreads_cleaned'), 'goodreads_cleaned'[rating] >= 4.0), [Total Books], 0)`
+[Download the Power BI dataset](https://raw.githubusercontent.com/JayanGupta/Sprint_Solutions/0888a7530c27332db86926f92b6192534f7c5b4d/batches/batch-04/sprint-05-power-bi/data/goodreads_cleaned.csv) and follow the illustrated guide above.
 
+## Takeaway
 
-[Previous sprint](../sprint-04-python-eda/README.md) · [Next sprint](../sprint-06-regression/README.md)
+Compare the average score with the volume of ratings. Publication year cannot tell us when a review was written.
+
+## Try it yourself
+
+1. Filter to Fantasy.
+2. Compare formats.
+3. Test a weighted rating measure.

@@ -1,15 +1,46 @@
-# Batch 04 · Sprint 9 · Compare churn ensembles using mobile usage records
+[Batch 04](../../../README.md#batch-04) · Sprint 09
 
-[Notebook](Sprint9_Solution_Simplified.ipynb) · [UCI Iranian Churn](data/iranian_churn.csv) · [Setup](../SETUP.md) · [Batch 04](../README.md)
+# Mobile churn with tree ensembles
 
-## Live project
+![Python](https://img.shields.io/badge/Python-16566B) ![scikit-learn](https://img.shields.io/badge/scikit--learn-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-09-ensembles/Sprint9_Solution_Simplified.ipynb)
 
-Compare a decision tree, random forest, boosting and logistic regression on the same mobile usage records. Tune the forest with training folds. Use cross_validation_comparison.csv to explain the selection. Sprint 7 covers a separate population.
+Can call failures, complaints and usage reveal churn more accurately than a single decision tree?
 
-## Run the notebook
+[Open the worked solution](Sprint9_Solution_Simplified.ipynb) · [Explore the dataset](data/iranian_churn.csv)
 
-Open the notebook in this folder and run the cells in order. Generated files go into the local `outputs/` folder.
+## What you will learn
 
-[Data sources](../DATA_SOURCES.md) · [Reference results](../VALIDATION.md)
+- Compare tree methods
+- Tune on validation folds
+- Measure held-out ranking
 
-[Previous sprint](../sprint-08-segmentation/README.md) · [Next sprint](../sprint-10-ann/README.md)
+## Reading the data · UCI Iranian Churn
+
+- Call Failure and Complains describe service issues. Subscription Length and Charge Amount describe the plan.
+- Seconds of Use and Frequency of SMS measure usage. Churn is the target.
+
+[Iranian Churn (2020), UCI Machine Learning Repository](https://doi.org/10.24432/C5JW3Z), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The bundled CSV preserves the original fields and records with normalized line endings.
+
+## How it works
+
+```mermaid
+flowchart LR
+    A[Mobile usage] --> B[Decision tree] & C[Random forest] & D[Boosting]
+    B & C & D --> E[Validation scores] --> F[Final test]
+```
+
+### Does tuning change the decision?
+
+![Does tuning change the decision?](images/example-1.png)
+
+The winning bar reflects training folds. The holdout is needed because we used those folds to choose the winner.
+
+## Takeaway
+
+Use the baseline from these same profiles to judge the gain. Confirm performance on a fresh sample including ambiguous accounts before allocating outreach resources.
+
+## Try it yourself
+
+1. Remove complaints.
+2. Add a depth of six.
+3. Compare fold variability.

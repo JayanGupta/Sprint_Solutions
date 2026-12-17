@@ -1,0 +1,2 @@
+# Preserve the UCI download byte for byte.
+batches/batch-04/sprint-10-ann/data/online_shoppers_intention.csv -text whitespace=cr-at-eol

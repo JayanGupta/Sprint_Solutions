@@ -1,63 +1,50 @@
-# Batch 02 · Sprint 5 · Subscription profiles
+[Batch 02](../../../README.md#batch-02) · Sprint 05
 
-[Notebook](Sprint5_Solution_Simplified.ipynb) · [Subscription profiles](data/customer_churn_revenue.csv) · [Requirements](../requirements.txt) · [Batch 02](../README.md)
+# Customer churn and annual revenue
 
-Estimate annual revenue and classify churn using separate models.
+![Python](https://img.shields.io/badge/Python-16566B) ![scikit-learn](https://img.shields.io/badge/scikit--learn-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-02/sprint-05-supervised-ml/Sprint5_Solution_Simplified.ipynb)
 
-## 🗺️ Visual Architecture & Workflow
-![Workflow Pipeline Diagram](images/pipeline_diagram.png)
+A subscription team has two questions. Which customers may leave and how much annual revenue is associated with each profile?
 
+[Open the worked solution](Sprint5_Solution_Simplified.ipynb) · [Explore the dataset](data/customer_churn_revenue.csv)
 
-## 📋 Overview
-| Detail | Info |
-|--------|------|
-| **Self-Paced Content** | Supervised Machine Learning |
-| **Dataset** | `customer_churn_revenue.csv` (5,000 customer profiles) |
-| **Tools Required** | Python 3, Jupyter Notebook, scikit-learn, pandas, seaborn, matplotlib |
-| **Difficulty** | Intermediate (Freshers entering Machine Learning) |
+## What you will learn
 
-## 🎯 Project Mission
-You are a **Data Scientist at an E-Commerce Subscription Platform**. Customer acquisition costs 5x to 7x more than retention. Executive leadership needs your team to solve two fundamental business problems:
+- Prepare numeric and categorical inputs
+- Measure churn alerts
+- Estimate a continuous amount
 
-1. **Classification Task**: Predict which customers are likely to **Churn** (`churn = 1`), enabling the marketing team to offer targeted retention discounts before they leave.
-2. **Regression Task**: Predict the customer's **Expected Annual Revenue** (`annual_revenue`), allowing the finance team to forecast corporate cash flows and prioritize VIP account management.
+## Reading the data · Subscription profiles
 
-## 📂 Files in This Sprint
-| File | Description |
-|------|-------------|
-| `Sprint5_Solution_Simplified.ipynb` | Executable solution notebook covering classification and regression workflows |
-| `data/customer_churn_revenue.csv` | 5,000 synthetic customer transactional profiles with churn & revenue targets |
-| `README.md` | This file |
+- customer_id identifies an account. tenure_months and monthly_charges describe its history.
+- contract_type and tech_support describe services. churn is a flag and annual_revenue is an amount.
 
-## 🗂️ Dataset Columns
-| Column | Description | Type |
-|--------|-------------|------|
-| `customer_id` | Unique customer identifier | Text |
-| `age` | Customer age (18 – 70) | Integer |
-| `gender` | Male / Female | Categorical |
-| `tenure_months` | Months subscribed with the platform | Integer |
-| `contract_type` | Month-to-Month, One-Year, Two-Year | Categorical |
-| `tech_support` | Active tech support coverage (Yes/No) | Categorical |
-| `paperless_billing`| Paperless invoicing (Yes/No) | Categorical |
-| `payment_method` | Electronic Check, Bank Transfer, Credit Card, etc. | Categorical |
-| `monthly_charges` | Monthly recurring subscription charge (₹) | Float |
-| `total_charges` | Cumulative historical charges paid (₹) | Float |
-| `churn` | Target 1: Churn status (0 = Retained, 1 = Churned) | Binary (0/1) |
-| `annual_revenue` | Target 2: Forecasted future annual spending (₹) | Continuous Float |
+## How it works
 
-## 🚀 Setup Instructions
-```bash
-pip install pandas numpy scikit-learn matplotlib seaborn
+```mermaid
+flowchart LR
+    A["Account features"] --> B["Prepare inputs"] --> C["Logistic churn score"] --> D["Evaluate alerts"]
+    B --> E[Linear revenue estimate] --> F[Measure errors]
 ```
-Open `Sprint5_Solution_Simplified.ipynb` and run all cells sequentially.
 
-## 📌 Key Machine Learning Concepts Covered
-- **Feature Scaling**: Transforming features to zero mean and unit variance ($z = \frac{x - \mu}{\sigma}$).
-- **One-Hot Encoding**: Representing multi-class categorical labels as binary dummy vectors.
-- **Sigmoid Function**: Mapping linear combinations to class probabilities ($P = \frac{1}{1 + e^{-z}}$).
-- **Confusion Matrix**: True Positives, False Positives, True Negatives, False Negatives.
-- **Precision vs Recall Tradeoff**: When catching every churner matters more than precision.
-- **$R^2$ Score**: Quantifying what percentage of revenue variance is explained by the model.
+### What does an unnecessary alert look like?
 
+![What does an unnecessary alert look like?](images/example-1.png)
 
-[Previous sprint](../sprint-04-power-bi/README.md) · [Next sprint](../sprint-06-unsupervised-ensemble/README.md)
+The upper-right cell counts calls to customers who stayed. The lower-left counts missed churners.
+
+### Does the model miss a pattern?
+
+![Does the model miss a pattern?](images/example-2.png)
+
+Look for a curve or widening spread. Either pattern suggests the errors vary across spending levels.
+
+## Takeaway
+
+Choose a call cutoff based on the outreach budget. Report the revenue error alongside the estimate. These snapshots lack a dated future outcome window.
+
+## Try it yourself
+
+1. Compare two contract types.
+2. Remove support status.
+3. Inspect the largest revenue miss.

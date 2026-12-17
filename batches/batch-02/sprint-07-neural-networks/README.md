@@ -1,58 +1,44 @@
-# Batch 02 · Sprint 7 · Apple sensor data
+[Batch 02](../../../README.md#batch-02) · Sprint 07
 
-[Notebook](Sprint7_Solution_Simplified.ipynb) · [Apple sensor data](data/apple_quality.csv) · [Requirements](../requirements.txt) · [Batch 02](../README.md)
+# Grading apples with sensor readings
 
-Train a neural network on seven physical measurements and test a new apple.
+![Python](https://img.shields.io/badge/Python-16566B) ![TensorFlow](https://img.shields.io/badge/TensorFlow-16566B) ![Keras](https://img.shields.io/badge/Keras-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-02/sprint-07-neural-networks/Sprint7_Solution_Simplified.ipynb)
 
-## 🗺️ Visual Architecture & Workflow
-![Workflow Pipeline Diagram](images/pipeline_diagram.png)
+Which apples should a packing line send to inspection? Predict a grade from seven physical measurements.
 
+[Open the worked solution](Sprint7_Solution_Simplified.ipynb) · [Explore the dataset](data/apple_quality.csv)
 
-## 📋 Overview
-| Detail | Info |
-|--------|------|
-| **Self-Paced Content** | Neural Network Fundamentals |
-| **Dataset** | `apple_quality.csv` (4,000 physical sensor readings) |
-| **Tools Required** | Python 3, Jupyter Notebook, PyTorch (`torch`), scikit-learn, pandas, matplotlib, seaborn |
-| **Difficulty** | Intermediate (Freshers entering Deep Learning) |
+## What you will learn
 
-## 🎯 Project Mission
-You are a **Machine Learning Engineer at an AgTech Food Processing Facility**. Conveyor belts transport thousands of freshly harvested apples every hour. Manual fruit grading is slow, inconsistent, and cost-prohibitive. Automated sensor stations on the conveyor measure 7 physical characteristics: **Size, Weight, Sweetness, Crunchiness, Juiciness, Ripeness, and Acidity**.
+- Scale measurements
+- Build a dense network
+- Compare grading errors
 
-Your objective is to design, train, and deploy an **Artificial Neural Network (Multi-Layer Perceptron)** to classify incoming apples as **Good** or **Bad** with high accuracy in real time.
+## Reading the data · Apple Quality
 
-## 📂 Files in This Sprint
-| File | Description |
-|------|-------------|
-| `Sprint7_Solution_Simplified.ipynb` | Executable solution notebook covering PyTorch MLP architecture and conveyor inference |
-| `data/apple_quality.csv` | 4,000 apple sensor records with physical measurements and quality labels |
-| `README.md` | This file |
+- Size and Weight describe the fruit.
+- Sweetness, Crunchiness and Juiciness measure texture and taste.
+- Ripeness and Acidity add maturity signals. Quality is the grade.
 
-## 🗂️ Dataset Columns
-| Column | Description | Type |
-|--------|-------------|------|
-| `A_id` | Unique identification number for each apple sample | Integer |
-| `Size` | Physical fruit diameter measurement (normalized) | Float |
-| `Weight` | Physical mass/weight measurement (normalized) | Float |
-| `Sweetness` | Brix sweetness reading from optical sensor | Float |
-| `Crunchiness` | Firmness reading from acoustic impact sensor | Float |
-| `Juiciness` | Moisture content from optical reflectance | Float |
-| `Ripeness` | Color spectrum ripeness index | Float |
-| `Acidity` | Chemical pH acidity indicator | Float |
-| `Quality` | Quality grade label: `good` or `bad` | Categorical / Binary |
+## How it works
 
-## 🚀 Setup Instructions
-```bash
-pip install torch pandas numpy scikit-learn matplotlib seaborn
+```mermaid
+flowchart LR
+    A["Seven measurements"] --> B["Standardize"] --> C["32 ReLU units"] --> D["16 ReLU units"] --> E["Good score"]
 ```
-Open `Sprint7_Solution_Simplified.ipynb` and run all cells sequentially.
 
-## 📌 Key Deep Learning Concepts Covered
-- **The Artificial Neuron**: Linear combination ($z = \sum w_i x_i + b$) followed by non-linear activation.
-- **Activation Functions**: Why **ReLU** ($f(x) = \max(0, x)$) prevents vanishing gradients in hidden layers, and **Sigmoid** ($f(z) = \frac{1}{1 + e^{-z}}$) outputs probabilities.
-- **Backpropagation**: Applying the calculus chain rule ($\frac{\partial L}{\partial w} = \frac{\partial L}{\partial y} \frac{\partial y}{\partial z} \frac{\partial z}{\partial w}$) to compute synaptic weight updates.
-- **Adam Optimizer**: Combining momentum with adaptive root mean square scaling for smooth loss descent.
-- **Batching & Epochs**: How mini-batch gradient descent balances computational throughput with stochastic regularization.
+### When does learning stop helping?
 
+![When does learning stop helping?](images/example-1.png)
 
-[Previous sprint](../sprint-06-unsupervised-ensemble/README.md) · [Next sprint](../sprint-08-deep-learning/README.md)
+A falling training curve alongside a rising validation curve is a warning sign for overfitting. Locate the lowest point of the validation curve.
+
+## Takeaway
+
+Send uncertain scores to inspection. A false acceptance and a false rejection have different costs. Test on another harvest before automating the line.
+
+## Try it yourself
+
+1. Remove Weight and compare validation loss.
+2. Try eight hidden units.
+3. Which mistake wastes more good fruit?

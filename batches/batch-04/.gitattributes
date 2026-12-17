@@ -1,2 +1,0 @@
-# Keep the original UCI download byte-for-byte consistent with DATA_SOURCES.md.
-sprint-10-ann/data/online_shoppers_intention.csv -text whitespace=cr-at-eol

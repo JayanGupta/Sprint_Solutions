@@ -1,56 +1,45 @@
-# Batch 04 · Sprint 2 · Swiggy restaurants
+[Batch 04](../../../README.md#batch-04) · Sprint 02
 
-[Notebook](Sprint2_Solution_Simplified.ipynb) · [Swiggy restaurants](data/restaurants.csv) · [Setup](../SETUP.md) · [Batch 04](../README.md)
+# Where should we eat in Bangalore?
 
-Build a SQLite database, then export a city summary and restaurant rankings.
+![Python](https://img.shields.io/badge/Python-16566B) ![SQLite](https://img.shields.io/badge/SQLite-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-02-sql/Sprint2_Solution_Simplified.ipynb)
 
-## 🗺️ Visual Architecture & Workflow
-![Workflow Pipeline Diagram](images/pipeline_diagram.png)
+A food delivery team wants an affordable restaurant shortlist and a ranking for each city.
 
+[Open the worked solution](Sprint2_Solution_Simplified.ipynb) · [Explore the dataset](data/restaurants.csv)
 
-## 📋 Overview
-| Detail | Info |
-|--------|------|
-| **Self-Paced Content** | Data Analysis with Databases |
-| **Dataset** | `restaurants.csv` — 61,425 Swiggy restaurant listings across 500+ Indian cities |
-| **Tools Required** | Python 3, Jupyter Notebook, SQLite (built-in) |
-| **Difficulty** | Beginner (Freshers) |
+## What you will learn
 
-## 🎯 Project Mission
-You are a **Data Analyst at Swiggy**. The business team needs answers about restaurant performance, cuisine popularity, pricing strategy, and city-wise trends from 61,000+ restaurant listings.
+- Load SQLite in memory
+- Filter and aggregate
+- Rank within each city
 
-## 📂 Files in This Sprint
-| File | Description |
-|------|-------------|
-| `Sprint2_Solution_Simplified.ipynb` | Main solution notebook (SQL via SQLite) |
-| `sprint2_queries.sql` | Standalone SQL queries file |
-| `data/restaurants.csv` | Raw Swiggy restaurant dataset |
-| `data/swiggy.db` | Generated SQLite database (created by notebook) |
-| `README.md` | This file |
+## Reading the data · Swiggy restaurants
 
-## 🗂️ Dataset Columns
-| Column | Description | Type |
-|--------|-------------|------|
-| `id` | Unique restaurant ID | Integer |
-| `name` | Restaurant name | Text |
-| `city` | City location | Text |
-| `rating` | Customer rating (1.0 – 5.0) | Float |
-| `rating_count` | Number of ratings | Integer |
-| `cuisine` | Type of cuisine served | Text |
-| `cost` | Cost for two (₹) | Integer |
+- id identifies a restaurant. city and cuisine describe its market.
+- cost is the listed price. rating is a score and rating_count measures review volume.
 
-## 🚀 Setup Instructions
-1. Ensure Python 3 and Jupyter Notebook are installed
-2. Required packages: `pandas`, `sqlite3` (built-in)
-3. Open `Sprint2_Solution_Simplified.ipynb` and run cells top-to-bottom
+[SQL practice queries](sprint2_queries.sql)
 
-## 📌 Key SQL Concepts Covered
-- DDL: `CREATE TABLE`, `DROP TABLE`
-- DML: `SELECT`, `INSERT`, `WHERE`, `LIKE`, `IN`
-- Aggregations: `GROUP BY`, `COUNT()`, `AVG()`, `SUM()`, `MIN()`, `MAX()`
-- Filtering groups: `HAVING`
-- Sorting: `ORDER BY ASC/DESC`, `LIMIT`
-- Window Functions: `RANK()`, `ROW_NUMBER()`, `PARTITION BY`
+## How it works
 
+```mermaid
+flowchart LR
+    A["Restaurants"] --> B["SQLite table"] --> C["Filter by budget"] --> D["Group by city"] --> E["Rank offers"]
+```
 
-[Previous sprint](../sprint-01-excel/README.md) · [Next sprint](../sprint-03-python-fundamentals/README.md)
+### Where is the selection widest?
+
+![Where is the selection widest?](images/example-1.png)
+
+The bars count restaurants. A customer demand chart would require orders or visits.
+
+## Takeaway
+
+Use the cost gap to shortlist restaurants, then compare review volume and cuisine. A highly rated listing with few reviews deserves a second look.
+
+## Try it yourself
+
+1. Find affordable restaurants in Chennai.
+2. Count distinct cuisines by city.
+3. Raise the review minimum to 500 and compare shortlists.

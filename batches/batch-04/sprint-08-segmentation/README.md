@@ -1,15 +1,49 @@
-# Batch 04 · Sprint 8 · Profile shoppers with K-Means
+[Batch 04](../../../README.md#batch-04) · Sprint 08
 
-[Notebook](Sprint8_Solution_Simplified.ipynb) · [Customer RFM and reviews](data/customer_reviews_segments.csv) · [Setup](../SETUP.md) · [Batch 04](../README.md)
+# Customer segmentation for a store
 
-## Live project
+![Python](https://img.shields.io/badge/Python-16566B) ![scikit-learn](https://img.shields.io/badge/scikit--learn-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-08-segmentation/Sprint8_Solution_Simplified.ipynb)
 
-Scale recency, frequency and spending. Use inertia and silhouette scores to select K, then compare the resulting groups in segment_profiles.csv.
+Which groups of shoppers need different marketing offers? Use behaviour to find groups without a target label.
 
-## Run the notebook
+[Open the worked solution](Sprint8_Solution_Simplified.ipynb) · [Explore the dataset](data/customer_reviews_segments.csv)
 
-Open the notebook in this folder and run the cells in order. Generated files go into the local `outputs/` folder.
+## What you will learn
 
-[Data sources](../DATA_SOURCES.md) · [Reference results](../VALIDATION.md)
+- Scale three behaviours
+- Compare cluster counts
+- Explain customer groups
 
-[Previous sprint](../sprint-07-classification/README.md) · [Next sprint](../sprint-09-ensembles/README.md)
+## Reading the data · Customer RFM profiles
+
+- customer_id identifies a shopper. recency_days counts days since purchase.
+- frequency_orders measures repeat purchases and monetary_spend totals spend. Review text stays out of clustering.
+
+## How it works
+
+```mermaid
+flowchart LR
+    A["RFM features"] --> B["Standardize"] --> C["Elbow and silhouette"] --> D["Centroids"] --> E["Offers"]
+```
+
+### Where do the gains slow down?
+
+![Where do the gains slow down?](images/example-1.png)
+
+We will use the strongest sampled silhouette score. This is a starting point for discussing whether the groups are useful.
+
+### Where are the cluster centres?
+
+![Where are the cluster centres?](images/example-2.png)
+
+Overlap in this view is possible because the model also considers order frequency.
+
+## Takeaway
+
+Consider a reminder for shoppers absent the longest and early access for frequent shoppers. Compare each idea with a control group before rolling it out.
+
+## Try it yourself
+
+1. Plot frequency against spend.
+2. Compare four clusters.
+3. Write a short offer for the most recent group.

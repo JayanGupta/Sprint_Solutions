@@ -1,15 +1,43 @@
-# Batch 04 · Sprint 7 · Predict telecom churn with logistic regression
+[Batch 04](../../../README.md#batch-04) · Sprint 07
 
-[Notebook](Sprint7_Solution_Simplified.ipynb) · [Telco Customer Churn](data/Telco-Customer-Churn.csv) · [Setup](../SETUP.md) · [Batch 04](../README.md)
+# Who might leave a telecom service?
 
-## Live project
+![Python](https://img.shields.io/badge/Python-16566B) ![scikit-learn](https://img.shields.io/badge/scikit--learn-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-07-classification/Sprint7_Solution_Simplified.ipynb)
 
-Use logistic regression to score subscribers. Compare precision and recall before deciding how many people to contact. The notebook exports churn_predictions.csv.
+A retention team can make only a limited number of calls. Find subscribers who may need attention.
 
-## Run the notebook
+[Open the worked solution](Sprint7_Solution_Simplified.ipynb) · [Explore the dataset](data/Telco-Customer-Churn.csv)
 
-Open the notebook in this folder and run the cells in order. Generated files go into the local `outputs/` folder.
+## What you will learn
 
-[Data sources](../DATA_SOURCES.md) · [Reference results](../VALIDATION.md)
+- Prepare service details
+- Fit logistic regression
+- Balance precision and recall
 
-[Previous sprint](../sprint-06-regression/README.md) · [Next sprint](../sprint-08-segmentation/README.md)
+## Reading the data · Telco customer accounts
+
+- tenure and MonthlyCharges describe the subscription. Contract and InternetService describe the offer.
+- TechSupport and OnlineSecurity describe extras. Churn records whether a customer left.
+
+## How it works
+
+```mermaid
+flowchart LR
+    A["Account details"] --> B["Weighted sum"] --> C["Sigmoid score"] --> D["Call cutoff"] --> E["Confusion matrix"]
+```
+
+### What does an unnecessary alert look like?
+
+![What does an unnecessary alert look like?](images/example-1.png)
+
+The upper-right cell counts calls to customers who stayed. The lower-left counts missed churners.
+
+## Takeaway
+
+Match the cutoff to the number of available calls. The churn label identifies a risk group but does not establish whether a phone call prevents churn.
+
+## Try it yourself
+
+1. Compare monthly and annual contracts.
+2. Try a 0.4 training cutoff.
+3. Count false alerts per 100 calls.

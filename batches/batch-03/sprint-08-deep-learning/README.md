@@ -1,52 +1,43 @@
-# Batch 03 · Sprint 8 · Product reviews
+[Batch 03](../../../README.md#batch-03) · Sprint 08
 
-[Notebook](Sprint8_Solution_Simplified.ipynb) · [Product reviews](data/product_reviews.csv) · [Requirements](../requirements.txt) · [Batch 03](../README.md)
+# Reading customer feedback with embeddings
 
-Use word embeddings to classify product reviews and try your own review.
+![Python](https://img.shields.io/badge/Python-16566B) ![TensorFlow](https://img.shields.io/badge/TensorFlow-16566B) ![Keras](https://img.shields.io/badge/Keras-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-03/sprint-08-deep-learning/Sprint8_Solution_Simplified.ipynb)
 
-## 🗺️ Visual Architecture & Workflow
-![Workflow Pipeline Diagram](images/pipeline_diagram.png)
+Can a support team use a short product review to identify an unhappy buyer?
 
+[Open the worked solution](Sprint8_Solution_Simplified.ipynb) · [Explore the dataset](data/product_reviews.csv)
 
-## 📋 Overview
-| Detail | Info |
-|--------|------|
-| **Self-Paced Content** | Deep Learning |
-| **Dataset** | `product_reviews.csv` (3,500 labeled e-commerce reviews) |
-| **Tools Required** | Python 3, Jupyter Notebook, PyTorch (`torch`), scikit-learn, pandas, matplotlib, seaborn |
-| **Difficulty** | Advanced (Freshers entering Deep Learning & NLP) |
+## What you will learn
 
-## 🎯 Project Mission
-You are an **AI / NLP Engineer at a Major E-Commerce Marketplace**. Millions of customer reviews are submitted across the platform every week. Traditional rule-based regex and keyword matching fail to capture context, nuances, and semantic meaning.
+- Check repeated reviews
+- Learn word vectors
+- Score new feedback
 
-Your objective is to design, train, and deploy an **End-to-End Deep Learning Natural Language Processing (NLP) Model** using PyTorch. The model will utilize **Learnable Word Embeddings** and a **Deep Neural Architecture** to automatically classify incoming reviews as **Positive** or **Negative** in real time.
+## Reading the data · Product reviews
 
-## 📂 Files in This Sprint
-| File | Description |
-|------|-------------|
-| `Sprint8_Solution_Simplified.ipynb` | Executable solution notebook covering tokenization, word embeddings, PyTorch architecture & live inference |
-| `data/product_reviews.csv` | 3,500 customer review texts with binary sentiment labels |
-| `README.md` | This file |
+- review_id identifies a record.
+- review_text contains the message. sentiment equals 1 for positive and 0 for negative.
 
-## 🗂️ Dataset Columns
-| Column | Description | Type |
-|--------|-------------|------|
-| `review_id` | Unique identification code for each review | Text |
-| `review_text` | Customer written product feedback | Text |
-| `sentiment` | Ground truth sentiment label (1 = Positive, 0 = Negative) | Binary (0/1) |
+## How it works
 
-## 🚀 Setup Instructions
-```bash
-pip install torch pandas numpy scikit-learn matplotlib seaborn
+```mermaid
+flowchart LR
+    A["Review"] --> B["Word IDs"] --> C["Embedding"] --> D["Average over words"] --> E["Positive score"]
 ```
-Open `Sprint8_Solution_Simplified.ipynb` and run all cells sequentially.
 
-## 📌 Key Deep Learning NLP Concepts Covered
-- **Dense Word Embeddings**: Continuous geometric vectors where similar words cluster together in Euclidean space.
-- **Global Average Pooling**: Compressing sequence dimensions without expensive recurrent cell overhead.
-- **Sequence Padding & Truncation**: Standardizing variable-length text sentences into fixed-shape PyTorch tensors.
-- **Binary Cross-Entropy Loss**: Measuring information-theoretic divergence between predicted confidence and true class.
-- **Live Text Inference**: End-to-end tokenization and forward pass for instant single-string predictions.
+### When does learning stop helping?
 
+![When does learning stop helping?](images/example-1.png)
 
-[Previous sprint](../sprint-07-neural-networks/README.md)
+A falling training curve alongside a rising validation curve is a warning sign for overfitting. Locate the lowest point of the validation curve.
+
+## Takeaway
+
+Use the score to prioritize a review queue. The small number of distinct sentences limits what the test can tell us about new writing styles.
+
+## Try it yourself
+
+1. Count repeated phrases.
+2. Compare 8 and 16 embedding dimensions.
+3. Test a sentence containing a negation.

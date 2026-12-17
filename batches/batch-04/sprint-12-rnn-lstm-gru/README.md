@@ -1,15 +1,46 @@
-# Batch 04 · Sprint 12 · Classify review sentiment with RNN, LSTM and GRU
+[Batch 04](../../../README.md#batch-04) · Sprint 12
 
-[Notebook](Sprint12_Solution_Simplified.ipynb) · [Keras IMDb review text](https://keras.io/api/datasets/imdb/) · [Setup](../SETUP.md) · [Batch 04](../README.md)
+# Does word order help us read a film review?
 
-## Live project
+![Python](https://img.shields.io/badge/Python-16566B) ![TensorFlow](https://img.shields.io/badge/TensorFlow-16566B) ![Keras](https://img.shields.io/badge/Keras-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-12-rnn-lstm-gru/Sprint12_Solution_Simplified.ipynb)
 
-Compare RNN, LSTM and GRU models on movie reviews. Use validation scores to select one and compare it with a word-count baseline in sentiment_test_metrics.csv. The first run needs internet for the Keras dataset and word index. Start with a fresh kernel.
+Choose a sentiment model for a movie review site by testing three ways to remember earlier words.
 
-## Run the notebook
+[Open the worked solution](Sprint12_Solution_Simplified.ipynb) · [Explore the dataset](https://keras.io/api/datasets/imdb/)
 
-Open the notebook in this folder and run the cells in order. Generated files go into the local `outputs/` folder.
+## What you will learn
 
-[Data sources](../DATA_SOURCES.md) · [Reference results](../VALIDATION.md)
+- Pad token sequences
+- Compare RNN, LSTM and GRU
+- Check a word-count baseline
 
-[Previous sprint](../sprint-11-cnn/README.md)
+## Reading the data · Keras IMDb reviews
+
+- Each review is a sequence of integer word IDs.
+- Zero marks padding. The label is 1 for positive and 0 for negative.
+
+[Keras IMDb](https://keras.io/api/datasets/imdb/) provides movie reviews collected by Maas et al. (2011), [Learning Word Vectors for Sentiment Analysis](https://ai.stanford.edu/~amaas/data/sentiment/). This exercise uses 3,200 training and 800 validation reviews from the training side, plus 1,000 separate test reviews. For offline use, run the loader once online to cache imdb.npz.
+
+## How it works
+
+```mermaid
+flowchart LR
+    A[Word IDs] --> B[Embedding] --> C[Simple RNN] & D[LSTM] & E[GRU]
+    C & D & E --> F[Compare validation accuracy] --> G[Test selected model]
+```
+
+### Which model finishes strongest?
+
+![Which model finishes strongest?](images/example-1.png)
+
+We select the final epoch of the strongest validation model. The test score is our independent check.
+
+## Takeaway
+
+Use the test comparison to weigh accuracy against training time. Shortening reviews saves compute but may remove the final verdict. A review classifier needs additional testing before use on products.
+
+## Try it yourself
+
+1. Change the length limit to 80.
+2. Compare validation curves for two epochs.
+3. Test a review with a late change of opinion.
