@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="282" viewBox="0 0 1080 282" font-family="Arial, sans-serif">
+<rect width="1080" height="282" rx="18" fill="#102a43"/>
+<text x="30" y="48" font-size="30" font-weight="700" fill="white">Why does the average change?</text>
+<rect x="26" y="75" width="330" height="180" rx="12" fill="#e1f2ff"/>
+<text x="46" y="116" font-size="21" font-weight="700" fill="#23465c">Book A</text>
+<text x="46" y="177" font-size="32" font-weight="700" fill="#102a43">5 stars</text>
+<text x="46" y="226" font-size="20" font-weight="400" fill="#102a43">1 rating</text>
+<rect x="374" y="75" width="330" height="180" rx="12" fill="#fff1d2"/>
+<text x="394" y="116" font-size="21" font-weight="700" fill="#23465c">Book B</text>
+<text x="394" y="177" font-size="32" font-weight="700" fill="#102a43">3 stars</text>
+<text x="394" y="226" font-size="20" font-weight="400" fill="#102a43">9 ratings</text>
+<rect x="722" y="75" width="330" height="180" rx="12" fill="#ccf6e9"/>
+<text x="742" y="116" font-size="21" font-weight="700" fill="#23465c">Weighted rating</text>
+<text x="742" y="177" font-size="32" font-weight="700" fill="#102a43">3.2 stars</text>
+<text x="742" y="226" font-size="20" font-weight="400" fill="#102a43">32 stars ÷ 10</text>
+</svg>

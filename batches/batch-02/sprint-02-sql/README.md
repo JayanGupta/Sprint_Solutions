@@ -8,6 +8,10 @@ A food delivery team wants an affordable restaurant shortlist and a ranking for 
 
 [Open the worked solution](Sprint2_Solution_Simplified.ipynb) · [Explore the dataset](data/restaurants.csv)
 
+## Getting started
+
+Open [the data folder](data/), select [restaurants.csv](data/restaurants.csv) and choose **Download raw file**. In Colab, use **Files → Upload**, then **Runtime → Run all**. For local use, put the file beside the notebook. Keep its original name.
+
 ## What you will learn
 
 - Load SQLite in memory
@@ -20,6 +24,12 @@ A food delivery team wants an affordable restaurant shortlist and a ranking for 
 - cost is the listed price. rating is a score and rating_count measures review volume.
 
 [SQL practice queries](sprint2_queries.sql)
+
+## Worked example
+
+![Which restaurants survive a budget filter? ₹250 · ₹400 · ₹550 · ₹250 · ₹400 · ₹325](images/worked-example.svg)
+
+Filtering happens before aggregation. A strict less-than comparison would also discard the ₹400 restaurant.
 
 ## How it works
 

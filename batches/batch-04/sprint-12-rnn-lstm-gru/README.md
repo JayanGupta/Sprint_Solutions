@@ -6,7 +6,11 @@
 
 Choose a sentiment model for a movie review site by testing three ways to remember earlier words.
 
-[Open the worked solution](Sprint12_Solution_Simplified.ipynb) · [Explore the dataset](https://keras.io/api/datasets/imdb/)
+[Open the worked solution](Sprint12_Solution_Simplified.ipynb) · [Explore the dataset](data/reviews.json)
+
+## Getting started
+
+Open [the data folder](data/), select [reviews.json](data/reviews.json) and choose **Download raw file**. In Colab, use **Files → Upload**, then **Runtime → Run all**. For local use, put the file beside the notebook. Keep its original name.
 
 ## What you will learn
 
@@ -19,7 +23,13 @@ Choose a sentiment model for a movie review site by testing three ways to rememb
 - Each review is a sequence of integer word IDs.
 - Zero marks padding. The label is 1 for positive and 0 for negative.
 
-[Keras IMDb](https://keras.io/api/datasets/imdb/) provides movie reviews collected by Maas et al. (2011), [Learning Word Vectors for Sentiment Analysis](https://ai.stanford.edu/~amaas/data/sentiment/). This exercise uses 3,200 training and 800 validation reviews from the training side, plus 1,000 separate test reviews. For offline use, run the loader once online to cache imdb.npz.
+[Keras IMDb](https://keras.io/api/datasets/imdb/) provides movie reviews collected by Maas et al. (2011), [Learning Word Vectors for Sentiment Analysis](https://ai.stanford.edu/~amaas/data/sentiment/). This exercise uses 3,200 training and 800 validation reviews from the training side, plus 1,000 separate test reviews. The uploaded JSON contains up to 120 tokens per review, labels and the vocabulary for a 5,000-ID model.
+
+## Worked example
+
+![How is a short review represented? 1 · 14 · 82 · 0 · 0 · …](images/worked-example.svg)
+
+The embedding layer masks zeros. The recurrent layer can focus on the review instead of treating empty positions as extra words.
 
 ## How it works
 

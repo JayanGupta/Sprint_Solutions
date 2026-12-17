@@ -19,6 +19,12 @@ Which brands offer meaningful discounts and have enough reviews to support a com
 - product_name and brand_name identify a listing. marked_price is MRP and discounted_price is the offer.
 - rating_count gives the number of ratings behind the rating value.
 
+## Worked example
+
+![Where did the discount come from? ₹2,000 · ₹1,500 · 25%](images/worked-example.svg)
+
+Use the original price as the denominator. Would the percentage change if the offer dropped to ₹1,200?
+
 ## How it works
 
 ```mermaid

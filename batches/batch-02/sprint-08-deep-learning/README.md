@@ -8,6 +8,10 @@ Can a support team use a short product review to identify an unhappy buyer?
 
 [Open the worked solution](Sprint8_Solution_Simplified.ipynb) · [Explore the dataset](data/product_reviews.csv)
 
+## Getting started
+
+Open [the data folder](data/), select [product_reviews.csv](data/product_reviews.csv) and choose **Download raw file**. In Colab, use **Files → Upload**, then **Runtime → Run all**. For local use, put the file beside the notebook. Keep its original name.
+
 ## What you will learn
 
 - Check repeated reviews
@@ -18,6 +22,12 @@ Can a support team use a short product review to identify an unhappy buyer?
 
 - review_id identifies a record.
 - review_text contains the message. sentiment equals 1 for positive and 0 for negative.
+
+## Worked example
+
+![What does averaging lose? “good then bad” · “bad then good” · Same result](images/worked-example.svg)
+
+Averaging the same three vectors gives the same answer in either order. What signal would a sequence model retain?
 
 ## How it works
 

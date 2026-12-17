@@ -11,10 +11,14 @@ flowchart LR
 
 ## Run a project
 
-- **Colab** · Open a notebook below and choose **Runtime → Run all**. A single downloaded notebook also works through **File → Upload notebook**.
-- **VS Code or Jupyter** · Select a Python 3.12 kernel. The first text cell lists the packages to install with %pip. Restart after installing and run from the top.
-- **Kaggle** · Import the notebook and enable internet for the first run.
-- **Data** · Most lessons first look in the adjacent data folder. With Git they can fetch a small shared snapshot into SprintData once. A direct download is available if Git is missing. For offline study, copy the linked file into a data folder beside the notebook. Cache the Keras movie reviews once online.
+![Download a file from GitHub, upload it in Colab and run all cells](batches/batch-04/sprint-03-python-fundamentals/images/upload.svg)
+
+1. **Download** · Click the dataset in your sprint row and select **Download raw file**. Keep the original filename. Leave apples.zip compressed.
+2. **Upload** · Open the Colab link in the same row. In the left sidebar choose **Files → Upload**, then select the file.
+3. **Run** · Choose **Runtime → Run all**. Upload the file again if you reset the runtime.
+
+For Jupyter or VS Code, place the file beside the notebook and select a Python 3.12 kernel. Install any missing packages listed in the introduction. For Kaggle, attach the file and use its input path.
+
 - **Excel and Power BI** · Download the dataset and follow the guide in the desktop application. For SQL, the notebook creates a temporary SQLite database.
 
 ## Batch 02
@@ -55,7 +59,7 @@ Twelve projects split Python, supervised learning and deep learning into separat
 |---|---|---|---|
 | [01 · Myntra fashion pricing](batches/batch-04/sprint-01-excel/) | [Myntra catalog](batches/batch-04/sprint-01-excel/data/myntra.xlsx) | [Guide](batches/batch-04/sprint-01-excel/Sprint1_Excel_StepByStep_Guide.md) | Excel |
 | [02 · Where should we eat in Bangalore?](batches/batch-04/sprint-02-sql/) | [Swiggy restaurants](batches/batch-04/sprint-02-sql/data/restaurants.csv) | [Notebook](batches/batch-04/sprint-02-sql/Sprint2_Solution_Simplified.ipynb) | [Colab](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-02-sql/Sprint2_Solution_Simplified.ipynb) |
-| [03 · A Python sales processor](batches/batch-04/sprint-03-python-fundamentals/) | [Sneaker Sales](batches/batch-04/sprint-03-python-fundamentals/data/sales.csv) | [Notebook](batches/batch-04/sprint-03-python-fundamentals/Sprint3_Solution_Simplified.ipynb) | [Colab](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-03-python-fundamentals/Sprint3_Solution_Simplified.ipynb) |
+| [03 · Python fundamentals in seven questions](batches/batch-04/sprint-03-python-fundamentals/) | [Sneaker Sales](batches/batch-04/sprint-03-python-fundamentals/data/sales.csv) | [Notebook](batches/batch-04/sprint-03-python-fundamentals/Sprint3_Solution_Simplified.ipynb) | [Colab](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-03-python-fundamentals/Sprint3_Solution_Simplified.ipynb) |
 | [04 · Finding hidden gems on IMDb](batches/batch-04/sprint-04-python-eda/) | [IMDb movies](batches/batch-04/sprint-04-python-eda/data/movies.csv) | [Notebook](batches/batch-04/sprint-04-python-eda/Sprint4_Solution_Simplified.ipynb) | [Colab](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-04-python-eda/Sprint4_Solution_Simplified.ipynb) |
 | [05 · Goodreads book dashboard](batches/batch-04/sprint-05-power-bi/) | [Goodreads books](batches/batch-04/sprint-05-power-bi/data/goodreads_cleaned.csv) | [Guide](batches/batch-04/sprint-05-power-bi/Sprint5_PowerBI_StepByStep_Guide.md) | Power BI |
 | [06 · Estimating annual revenue](batches/batch-04/sprint-06-regression/) | [Subscription profiles](batches/batch-04/sprint-06-regression/data/customer_churn_revenue.csv) | [Notebook](batches/batch-04/sprint-06-regression/Sprint6_Solution_Simplified.ipynb) | [Colab](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-06-regression/Sprint6_Solution_Simplified.ipynb) |
@@ -64,7 +68,7 @@ Twelve projects split Python, supervised learning and deep learning into separat
 | [09 · Mobile churn with tree ensembles](batches/batch-04/sprint-09-ensembles/) | [UCI Iranian Churn](batches/batch-04/sprint-09-ensembles/data/iranian_churn.csv) | [Notebook](batches/batch-04/sprint-09-ensembles/Sprint9_Solution_Simplified.ipynb) | [Colab](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-09-ensembles/Sprint9_Solution_Simplified.ipynb) |
 | [10 · Will a shopper place an order?](batches/batch-04/sprint-10-ann/) | [UCI Online Shoppers](batches/batch-04/sprint-10-ann/data/online_shoppers_intention.csv) | [Notebook](batches/batch-04/sprint-10-ann/Sprint10_Solution_Simplified.ipynb) | [Colab](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-10-ann/Sprint10_Solution_Simplified.ipynb) |
 | [11 · Grading apples from photographs](batches/batch-04/sprint-11-cnn/) | [Apple freshness photos](batches/batch-04/sprint-11-cnn/data/apples.zip) | [Notebook](batches/batch-04/sprint-11-cnn/Sprint11_Solution_Simplified.ipynb) | [Colab](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-11-cnn/Sprint11_Solution_Simplified.ipynb) |
-| [12 · Does word order help us read a film review?](batches/batch-04/sprint-12-rnn-lstm-gru/) | [Keras IMDb reviews](https://keras.io/api/datasets/imdb/) | [Notebook](batches/batch-04/sprint-12-rnn-lstm-gru/Sprint12_Solution_Simplified.ipynb) | [Colab](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-12-rnn-lstm-gru/Sprint12_Solution_Simplified.ipynb) |
+| [12 · Does word order help us read a film review?](batches/batch-04/sprint-12-rnn-lstm-gru/) | [IMDb review sample](batches/batch-04/sprint-12-rnn-lstm-gru/data/reviews.json) | [Notebook](batches/batch-04/sprint-12-rnn-lstm-gru/Sprint12_Solution_Simplified.ipynb) | [Colab](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-12-rnn-lstm-gru/Sprint12_Solution_Simplified.ipynb) |
 
 <details>
 <summary>Original curriculum schedule for reference</summary>

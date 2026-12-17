@@ -8,6 +8,10 @@ Can call failures, complaints and usage reveal churn more accurately than a sing
 
 [Open the worked solution](Sprint9_Solution_Simplified.ipynb) · [Explore the dataset](data/iranian_churn.csv)
 
+## Getting started
+
+Open [the data folder](data/), select [iranian_churn.csv](data/iranian_churn.csv) and choose **Download raw file**. In Colab, use **Files → Upload**, then **Runtime → Run all**. For local use, put the file beside the notebook. Keep its original name.
+
 ## What you will learn
 
 - Compare tree methods
@@ -20,6 +24,12 @@ Can call failures, complaints and usage reveal churn more accurately than a sing
 - Seconds of Use and Frequency of SMS measure usage. Churn is the target.
 
 [Iranian Churn (2020), UCI Machine Learning Repository](https://doi.org/10.24432/C5JW3Z), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The bundled CSV preserves the original fields and records with normalized line endings.
+
+## Worked example
+
+![How does a forest combine predictions? 0.2 · 0.6 · 0.7 · 1.5 ÷ 3 · 0.50](images/worked-example.svg)
+
+A random forest averages class probabilities. Boosting builds trees in sequence to correct earlier errors.
 
 ## How it works
 

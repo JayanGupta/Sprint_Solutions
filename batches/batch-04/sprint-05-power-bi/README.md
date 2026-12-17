@@ -19,6 +19,12 @@ Help an editor compare reader engagement across genres and publication years.
 - book_id identifies an edition. genre and book_format define groups.
 - rating is a score. ratings_count and reviews_count measure different types of engagement. publish_year dates the edition.
 
+## Worked example
+
+![Why does the average change? 5 stars · 3 stars · 3.2 stars](images/worked-example.svg)
+
+Giving each book equal weight produces 4 stars. Giving every reader equal weight produces 3.2. Label the measure clearly.
+
 ## How it works
 
 ```mermaid

@@ -8,6 +8,10 @@ Which apples should a packing line send to inspection? Predict a grade from seve
 
 [Open the worked solution](Sprint7_Solution_Simplified.ipynb) · [Explore the dataset](data/apple_quality.csv)
 
+## Getting started
+
+Open [the data folder](data/), select [apple_quality.csv](data/apple_quality.csv) and choose **Download raw file**. In Colab, use **Files → Upload**, then **Runtime → Run all**. For local use, put the file beside the notebook. Keep its original name.
+
 ## What you will learn
 
 - Scale measurements
@@ -19,6 +23,12 @@ Which apples should a packing line send to inspection? Predict a grade from seve
 - Size and Weight describe the fruit.
 - Sweetness, Crunchiness and Juiciness measure texture and taste.
 - Ripeness and Acidity add maturity signals. Quality is the grade.
+
+## Worked example
+
+![How does a grade become an error? 7 inputs · 0.82 · Predict good](images/worked-example.svg)
+
+This is a false positive for the good class. Locate the cell with actual bad and predicted good in the confusion matrix.
 
 ## How it works
 

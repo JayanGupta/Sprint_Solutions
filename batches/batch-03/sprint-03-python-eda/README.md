@@ -8,6 +8,10 @@ A streaming team wants strong films that have received relatively little attenti
 
 [Open the worked solution](Sprint3_Solution_Simplified.ipynb) · [Explore the dataset](data/movies.csv)
 
+## Getting started
+
+Open [the data folder](data/), select [movies.csv](data/movies.csv) and choose **Download raw file**. In Colab, use **Files → Upload**, then **Runtime → Run all**. For local use, put the file beside the notebook. Keep its original name.
+
 ## What you will learn
 
 - Convert text to numbers
@@ -18,6 +22,12 @@ A streaming team wants strong films that have received relatively little attenti
 
 - name and year identify a release. genre can contain several labels.
 - rating is the audience score. votes measures participation. duration and gross_income arrive as formatted text.
+
+## Worked example
+
+![How much evidence supports a rating? 9.0 · 8.6 · Film B](images/worked-example.svg)
+
+A vote threshold removes thinly rated titles. It can also exclude new releases. Compare the shortlist with and without it.
 
 ## How it works
 

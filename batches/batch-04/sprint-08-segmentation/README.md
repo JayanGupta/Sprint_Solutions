@@ -8,6 +8,10 @@ Which groups of shoppers need different marketing offers? Use behaviour to find 
 
 [Open the worked solution](Sprint8_Solution_Simplified.ipynb) · [Explore the dataset](data/customer_reviews_segments.csv)
 
+## Getting started
+
+Open [the data folder](data/), select [customer_reviews_segments.csv](data/customer_reviews_segments.csv) and choose **Download raw file**. In Colab, use **Files → Upload**, then **Runtime → Run all**. For local use, put the file beside the notebook. Keep its original name.
+
 ## What you will learn
 
 - Scale three behaviours
@@ -18,6 +22,12 @@ Which groups of shoppers need different marketing offers? Use behaviour to find 
 
 - customer_id identifies a shopper. recency_days counts days since purchase.
 - frequency_orders measures repeat purchases and monetary_spend totals spend. Review text stays out of clustering.
+
+## Worked example
+
+![Read one shopper’s RFM profile 4 days · 6 orders · ₹9,000](images/worked-example.svg)
+
+Recent buyers have small recency values. Compare each measure with the rest of the store before assigning a label.
 
 ## How it works
 

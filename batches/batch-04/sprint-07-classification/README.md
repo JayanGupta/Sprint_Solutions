@@ -8,6 +8,10 @@ A retention team can make only a limited number of calls. Find subscribers who m
 
 [Open the worked solution](Sprint7_Solution_Simplified.ipynb) · [Explore the dataset](data/Telco-Customer-Churn.csv)
 
+## Getting started
+
+Open [the data folder](data/), select [Telco-Customer-Churn.csv](data/Telco-Customer-Churn.csv) and choose **Download raw file**. In Colab, use **Files → Upload**, then **Runtime → Run all**. For local use, put the file beside the notebook. Keep its original name.
+
 ## What you will learn
 
 - Prepare service details
@@ -18,6 +22,12 @@ A retention team can make only a limited number of calls. Find subscribers who m
 
 - tenure and MonthlyCharges describe the subscription. Contract and InternetService describe the offer.
 - TechSupport and OnlineSecurity describe extras. Churn records whether a customer left.
+
+## Worked example
+
+![What does a churn alert cost? 10 alerts · 6 left · 60%](images/worked-example.svg)
+
+Precision describes the call list. To calculate recall we also need the number of people who left without an alert.
 
 ## How it works
 

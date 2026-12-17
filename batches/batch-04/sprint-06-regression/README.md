@@ -8,6 +8,10 @@ How closely can we estimate annual customer revenue from a subscription profile?
 
 [Open the worked solution](Sprint6_Solution_Simplified.ipynb) · [Explore the dataset](data/customer_churn_revenue.csv)
 
+## Getting started
+
+Open [the data folder](data/), select [customer_churn_revenue.csv](data/customer_churn_revenue.csv) and choose **Download raw file**. In Colab, use **Files → Upload**, then **Runtime → Run all**. For local use, put the file beside the notebook. Keep its original name.
+
 ## What you will learn
 
 - Encode contract types
@@ -18,6 +22,12 @@ How closely can we estimate annual customer revenue from a subscription profile?
 
 - tenure_months and monthly_charges describe the account. contract_type and tech_support describe service choices.
 - annual_revenue is the target. Neither churn nor total_charges enters the model.
+
+## Worked example
+
+![Which way did the estimate miss? ₹8,000 · ₹7,500 · +₹500](images/worked-example.svg)
+
+A positive residual means the model estimated too little. Find a point above the diagonal in the plot below.
 
 ## How it works
 

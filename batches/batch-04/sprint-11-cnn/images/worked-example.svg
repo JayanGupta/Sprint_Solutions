@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="282" viewBox="0 0 1080 282" font-family="Arial, sans-serif">
+<rect width="1080" height="282" rx="18" fill="#102a43"/>
+<text x="30" y="48" font-size="30" font-weight="700" fill="white">How does max pooling shrink an image?</text>
+<rect x="26" y="75" width="330" height="180" rx="12" fill="#e1f2ff"/>
+<text x="46" y="116" font-size="21" font-weight="700" fill="#23465c">Top row</text>
+<text x="46" y="177" font-size="32" font-weight="700" fill="#102a43">0.1     0.8</text>
+<text x="46" y="226" font-size="20" font-weight="400" fill="#102a43">Two activations</text>
+<rect x="374" y="75" width="330" height="180" rx="12" fill="#fff1d2"/>
+<text x="394" y="116" font-size="21" font-weight="700" fill="#23465c">Bottom row</text>
+<text x="394" y="177" font-size="32" font-weight="700" fill="#102a43">0.4     0.2</text>
+<text x="394" y="226" font-size="20" font-weight="400" fill="#102a43">Two more activations</text>
+<rect x="722" y="75" width="330" height="180" rx="12" fill="#ccf6e9"/>
+<text x="742" y="116" font-size="21" font-weight="700" fill="#23465c">2 × 2 max pool</text>
+<text x="742" y="177" font-size="32" font-weight="700" fill="#102a43">0.8</text>
+<text x="742" y="226" font-size="20" font-weight="400" fill="#102a43">One output</text>
+</svg>

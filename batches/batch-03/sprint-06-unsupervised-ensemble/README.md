@@ -8,6 +8,10 @@ A marketing team wants useful customer segments and a way to prioritize negative
 
 [Open the worked solution](Sprint6_Solution_Simplified.ipynb) · [Explore the dataset](data/customer_reviews_segments.csv)
 
+## Getting started
+
+Open [the data folder](data/), select [customer_reviews_segments.csv](data/customer_reviews_segments.csv) and choose **Download raw file**. In Colab, use **Files → Upload**, then **Runtime → Run all**. For local use, put the file beside the notebook. Keep its original name.
+
 ## What you will learn
 
 - Scale RFM data
@@ -18,6 +22,12 @@ A marketing team wants useful customer segments and a way to prioritize negative
 
 - recency_days measures time since purchase. frequency_orders counts orders and monetary_spend totals spend.
 - review_text is a customer message. sentiment is a binary label.
+
+## Worked example
+
+![Two different ways to read one customer 3 orders · RFM profile · “Arrived late”](images/worked-example.svg)
+
+A frequent customer can have a poor delivery experience. A cluster alone cannot tell us how the customer felt.
 
 ## How it works
 

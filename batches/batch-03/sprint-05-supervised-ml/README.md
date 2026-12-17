@@ -8,6 +8,10 @@ A subscription team has two questions. Which customers may leave and how much an
 
 [Open the worked solution](Sprint5_Solution_Simplified.ipynb) · [Explore the dataset](data/customer_churn_revenue.csv)
 
+## Getting started
+
+Open [the data folder](data/), select [customer_churn_revenue.csv](data/customer_churn_revenue.csv) and choose **Download raw file**. In Colab, use **Files → Upload**, then **Runtime → Run all**. For local use, put the file beside the notebook. Keep its original name.
+
 ## What you will learn
 
 - Prepare numeric and categorical inputs
@@ -18,6 +22,12 @@ A subscription team has two questions. Which customers may leave and how much an
 
 - customer_id identifies an account. tenure_months and monthly_charges describe its history.
 - contract_type and tech_support describe services. churn is a flag and annual_revenue is an amount.
+
+## Worked example
+
+![Two questions for one account 12 months · 0.70 · ₹6,000](images/worked-example.svg)
+
+A churn score can trigger a call. A revenue estimate has currency units. Evaluate the two predictions separately.
 
 ## How it works
 
