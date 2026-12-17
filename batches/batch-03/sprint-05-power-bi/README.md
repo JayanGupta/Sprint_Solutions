@@ -2,34 +2,20 @@
 
 **Self-paced content:** Data Dashboarding and Business Intelligence  
 **Live project class:** Building an Interactive E-Commerce Dashboard in Power BI  
-**Release date / session date:** TBD / TBD  
-**Material status:** Retail adaptation required
+**Release date / session date:** TBD / TBD
 
-## Prepare before the session
+## Start the solution
 
-Power Query, relational modeling, measures, DAX, visual selection, slicers, and dashboard storytelling.
+For the live class, open the [walkthrough](Sprint5_PowerBI_StepByStep_Guide.md) and [ready-to-import tables](data/). Python is optional.
 
-The existing guide uses books; a retail-specific guide/report requires adapting the schema and DAX. No completed retail .pbix is supplied.
+Open [Sprint5_Solution_Simplified.ipynb](Sprint5_Solution_Simplified.ipynb) and run the cells from top to bottom. This sprint has its own complete code, explanations, and outputs; no prior sprint notebook must be executed first.
 
-## Existing material to reuse
+**Included:** Notebook + Power BI walkthrough / DAX.
 
-Reuse the original Power BI guide for workflow and DAX concepts. Its Goodreads dataset differs from the retail project; use the cleaned Sneaker Sales tables from Sprint 4.
+**Data and scope:** Existing Sneaker Sales retail tables; the notebook exports a star schema.
 
-- [Original source guide / notebook](../../../Sprint%204%20-%20Power%20BI%20Dashboarding/Sprint4_PowerBI_StepByStep_Guide.md)
-- [Original project overview](../../../Sprint%204%20-%20Power%20BI%20Dashboarding/README.md)
-- [Sneaker Sales dataset and exercises](../../../datasets/Sneaker%20Sales/)
-- [Retail SQL solutions](../../../datasets/Sneaker%20Sales/Solutions%20Sneakers.sql)
+Follow [the solved Power BI walkthrough](Sprint5_PowerBI_StepByStep_Guide.md). [DAX measures](sprint5_measures.dax) and expected KPI/filter totals are included. Build the native .pbix using those steps.
 
-Open the source notebook in its original folder so relative `data/...` references resolve. Selected sections may depend on setup cells earlier in the notebook.
+Generated files go to this sprint's `outputs/` folder.
 
-## Live project workflow
-
-1. Import the cleaned retail tables and validate one-to-many relationships.
-2. Create sales, quantity, order-count, and average-order-value measures with a declared order grain.
-3. Build an interactive dashboard with time, category, and location filters and reconcile KPI totals with Sprint 4.
-
-## Expected deliverable
-
-A Power BI report (.pbix), dashboard screenshot, and KPI definitions.
-
-[Batch 3 curriculum](../README.md) · [Content mapping](../CONTENT_MAPPING.md) · [Previous sprint](../sprint-04-python-eda/README.md) · [Next sprint](../sprint-06-regression/README.md)
+[Setup and dependencies](../SETUP.md) · [Data sources](../DATA_SOURCES.md) · [Validation](../VALIDATION.md) · [Batch 3 curriculum](../README.md)

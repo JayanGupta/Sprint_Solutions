@@ -8,9 +8,9 @@
 
 Start with your batch page: original solution-folder numbers differ from Batch 3 sprint numbers. Existing notebooks and datasets remain shared in their original paths. Batch names are provisional; new cohort dates are TBD.
 
-[Batch organization](batches/README.md) · [Original schedule reference](batches/legacy-schedule.md) · [Batch 3 source mapping and preparation gaps](batches/batch-03/CONTENT_MAPPING.md)
+[Batch organization](batches/README.md) · [Original schedule reference](batches/legacy-schedule.md) · [Batch 3 solution mapping](batches/batch-03/CONTENT_MAPPING.md)
 
-Batch 3 session guides identify reused material and the adaptations still needed, including purchase labels, an apple-image CNN dataset, and recurrent sentiment models. The original library below describes the eight existing source projects, not twelve newly completed solutions.
+Batch 3 now includes twelve standalone step-by-step solution notebooks, plus Excel and Power BI walkthroughs. See [setup](batches/batch-03/SETUP.md), [data sources](batches/batch-03/DATA_SOURCES.md), and [validation](batches/batch-03/VALIDATION.md). The original library below retains its eight legacy projects.
 
 ---
 
