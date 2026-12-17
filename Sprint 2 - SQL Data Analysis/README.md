@@ -9,7 +9,6 @@
 | Detail | Info |
 |--------|------|
 | **Self-Paced Content** | Data Analysis with Databases |
-| **Live Session Duration** | 1.5 – 1.75 hours |
 | **Dataset** | `restaurants.csv` — 61,425 Swiggy restaurant listings across 500+ Indian cities |
 | **Tools Required** | Python 3, Jupyter Notebook, SQLite (built-in) |
 | **Difficulty** | Beginner (Freshers) |
@@ -36,18 +35,6 @@ You are a **Data Analyst at Swiggy**. The business team needs answers about rest
 | `rating_count` | Number of ratings | Integer |
 | `cuisine` | Type of cuisine served | Text |
 | `cost` | Cost for two (₹) | Integer |
-
-## ⏱️ Lecture Timeline (90–105 min)
-| Time | Section | What You'll Cover |
-|------|---------|-------------------|
-| 0–10 min | **Q1: DB Setup** | CREATE TABLE, data types, primary keys |
-| 10–20 min | **Q2: Data Loading** | Loading CSV into SQLite via pandas |
-| 20–35 min | **Q3: Filtering** | WHERE, LIKE, IN, AND/OR |
-| 35–50 min | **Q4: Aggregations** | GROUP BY, COUNT, AVG, SUM |
-| 50–60 min | **Q5: HAVING** | Filtering groups after aggregation |
-| 60–70 min | **Q6: Sorting** | ORDER BY, LIMIT, Top-N queries |
-| 70–85 min | **Q7: Window Functions** | RANK(), ROW_NUMBER(), PARTITION BY |
-| 85–105 min | **Q8: Export & Wrap-up** | Export results to CSV, key takeaways |
 
 ## 🚀 Setup Instructions
 1. Ensure Python 3 and Jupyter Notebook are installed

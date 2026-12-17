@@ -1,17 +1,9 @@
-# Batch 3 · Sprint 4 · Session 4
+# Batch 3 · Sprint 4 · Clean and visualize movie ratings, votes and box office data
 
-**Self-paced content:** Data Cleaning, Exploratory Data Analysis and Visualization with Python  
-**Live project class:** Cleaning and Analyzing the E-Commerce Dataset in Python  
-**Release date / session date:** TBD / TBD
+**Self-paced content:** Data Cleaning, Exploratory Data Analysis and Visualization with Python
 
-## Start the solution
+[Notebook](../../../Sprint%203%20-%20Python%20Data%20Analysis/Sprint3_Solution_Simplified.ipynb) · [IMDb movie metadata](../../../Sprint%203%20-%20Python%20Data%20Analysis/data/movies.csv)
 
-Open [Sprint4_Solution_Simplified.ipynb](Sprint4_Solution_Simplified.ipynb) and run the cells from top to bottom. This sprint has its own complete code, explanations, and outputs; no prior sprint notebook must be executed first.
+Run the notebook in the original Python analysis folder. It reads movies.csv and exports movies_cleaned.csv. Skip the old sprint number in the title.
 
-**Included:** Complete retail EDA notebook.
-
-**Data and scope:** Existing Sneaker Sales retail tables, loaded independently of previous sprint exports.
-
-Generated files go to this sprint's `outputs/` folder.
-
-[Setup and dependencies](../SETUP.md) · [Data sources](../DATA_SOURCES.md) · [Validation](../VALIDATION.md) · [Batch 3 curriculum](../README.md)
+[Setup](../SETUP.md) · [Curriculum](../README.md)

@@ -9,7 +9,6 @@
 | Detail | Info |
 |--------|------|
 | **Self-Paced Content** | Unsupervised & Ensemble Learning and Other ML Techniques |
-| **Live Session Duration** | 1.5 – 1.75 hours (90–105 minutes) |
 | **Dataset** | `customer_reviews_segments.csv` (3,000 customer RFM & review records) |
 | **Tools Required** | Python 3, Jupyter Notebook, scikit-learn, pandas, seaborn, matplotlib |
 | **Difficulty** | Intermediate (Freshers) |
@@ -37,18 +36,6 @@ In this sprint, you apply two core machine learning paradigms:
 | `monetary_spend` | Cumulative lifetime spend (₹) | Float |
 | `review_text` | Customer written product review | Text |
 | `sentiment` | Review sentiment label (1 = Positive, 0 = Negative) | Binary (0/1) |
-
-## ⏱️ Lecture Timeline (90–105 min)
-| Time | Section | What You'll Cover |
-|------|---------|-------------------|
-| 0–12 min | **Q1: RFM Framework & Audit** | Understand Recency, Frequency, Monetary value distributions |
-| 12–25 min | **Q2: Feature Scaling & Elbow Method** | Why scaling matters for Euclidean distance, inertia curve, optimal $K$ |
-| 25–40 min | **Q3: K-Means Training & Visualization** | Train K-Means ($K=4$), scatter plot in 2D space |
-| 40–55 min | **Q4: Cluster Personas & CRM Strategy** | Profiling clusters: VIP Champions, Loyal Regulars, At-Risk Shoppers |
-| 55–68 min | **Q5: NLP & TF-IDF Vectorization** | Tokenization, stopwords, TF-IDF calculation, sparse matrices |
-| 68–80 min | **Q6: Decision Tree vs Random Forest** | Theory of Bagging, bootstrapping, majority voting across 100 trees |
-| 80–92 min | **Q7: Classification Evaluation** | Accuracy comparison, Confusion Matrix, Precision, Recall |
-| 92–105 min | **Q8: Sentiment Keywords & Wrap-up** | Feature importances, top positive/negative words, commercial strategy |
 
 ## 🚀 Setup Instructions
 ```bash

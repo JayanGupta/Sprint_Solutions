@@ -1,17 +1,9 @@
-# Batch 3 · Sprint 9 · Session 9
+# Batch 3 · Sprint 9 · Compare churn ensembles using mobile usage records
 
-**Self-paced content:** Ensemble Learning, Model Evaluation and Optimization  
-**Live project class:** Customer Churn Prediction Using Ensemble Models  
-**Release date / session date:** TBD / TBD
+**Self-paced content:** Ensemble Learning, Model Evaluation and Optimization
 
-## Start the solution
+[Notebook](../../../batches/batch-03/sprint-09-ensembles/Sprint9_Solution_Simplified.ipynb) · [UCI Iranian Churn](../../../batches/batch-03/sprint-09-ensembles/data/iranian_churn.csv)
 
-Open [Sprint9_Solution_Simplified.ipynb](Sprint9_Solution_Simplified.ipynb) and run the cells from top to bottom. This sprint has its own complete code, explanations, and outputs; no prior sprint notebook must be executed first.
+Compare logistic regression, a tree, a forest and boosting on the same Iranian mobile usage records. Use the local logistic model as the baseline. Sprint 7 uses a separate dataset.
 
-**Included:** Complete churn ensemble notebook.
-
-**Data and scope:** Same churn features and split as Sprint 7; tree, forest, boosting, and logistic comparisons.
-
-Generated files go to this sprint's `outputs/` folder.
-
-[Setup and dependencies](../SETUP.md) · [Data sources](../DATA_SOURCES.md) · [Validation](../VALIDATION.md) · [Batch 3 curriculum](../README.md)
+[Setup](../SETUP.md) · [Curriculum](../README.md)

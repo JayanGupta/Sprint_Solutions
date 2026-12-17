@@ -1,22 +1,22 @@
-# Batch 3 complete solution mapping
+# Where to find each solution
 
-All twelve sprints have standalone step-by-step notebooks. Excel and Power BI have additional manual construction guides, matching the guide-based format of the original repository. Native Excel/Power BI files are not prebuilt.
+Batch 3 uses the original Myntra, Swiggy, IMDb movie and Goodreads lessons for Sprints 1, 2, 4 and 5. Their original folder numbers are 1, 2, 3 and 4 respectively. The remaining eight notebooks live in this batch.
 
-| New sprint | Solution | Data and scope |
-| --- | --- | --- |
-| 1 | [Sprint1_Solution_Simplified.ipynb](sprint-01-excel/Sprint1_Solution_Simplified.ipynb) | Existing Sneaker Sales retail transactions. |
-| 2 | [Sprint2_Solution_Simplified.ipynb](sprint-02-sql/Sprint2_Solution_Simplified.ipynb) | Existing Sneaker Sales retail tables. |
-| 3 | [Sprint3_Solution_Simplified.ipynb](sprint-03-python-fundamentals/Sprint3_Solution_Simplified.ipynb) | Existing Sneaker Sales sales.csv; standard-library Python processing. |
-| 4 | [Sprint4_Solution_Simplified.ipynb](sprint-04-python-eda/Sprint4_Solution_Simplified.ipynb) | Existing Sneaker Sales retail tables, loaded independently of previous sprint exports. |
-| 5 | [Sprint5_Solution_Simplified.ipynb](sprint-05-power-bi/Sprint5_Solution_Simplified.ipynb) | Existing Sneaker Sales retail tables; the notebook exports a star schema. |
-| 6 | [Sprint6_Solution_Simplified.ipynb](sprint-06-regression/Sprint6_Solution_Simplified.ipynb) | Existing customer profiles and annual_revenue target. This is supervised estimation without a documented future label window. |
-| 7 | [Sprint7_Solution_Simplified.ipynb](sprint-07-classification/Sprint7_Solution_Simplified.ipynb) | Existing customer profiles and churn labels. |
-| 8 | [Sprint8_Solution_Simplified.ipynb](sprint-08-segmentation/Sprint8_Solution_Simplified.ipynb) | Existing customer RFM features; sentiment is excluded from clustering. |
-| 9 | [Sprint9_Solution_Simplified.ipynb](sprint-09-ensembles/Sprint9_Solution_Simplified.ipynb) | Same churn features and split as Sprint 7; tree, forest, boosting, and logistic comparisons. |
-| 10 | [Sprint10_Solution_Simplified.ipynb](sprint-10-ann/Sprint10_Solution_Simplified.ipynb) | Bundled UCI shopping sessions with purchase/non-purchase labels; a scikit-learn synthetic warm-up is explicitly separate. |
-| 11 | [Sprint11_Solution_Simplified.ipynb](sprint-11-cnn/Sprint11_Solution_Simplified.ipynb) | Bundled, attributed fresh/rotten apple image crops, grouped before splitting. |
-| 12 | [Sprint12_Solution_Simplified.ipynb](sprint-12-rnn-lstm-gru/Sprint12_Solution_Simplified.ipynb) | Built-in keras.datasets.imdb movie reviews, official train/test boundary and classroom subsets; PyTorch recurrent models. |
+| Sprint | Self-paced content | Live project | Dataset | Solution |
+| --- | --- | --- | --- | --- |
+| [1](sprint-01-excel/README.md) | Foundations of Data Analysis with Excel | Analyze prices and discounts in Excel | [Myntra fashion listings](../../Sprint%201%20-%20Excel%20Data%20Analysis/data/myntra.xlsx) | [Excel guide](../../Sprint%201%20-%20Excel%20Data%20Analysis/Sprint1_Excel_StepByStep_Guide.md) |
+| [2](sprint-02-sql/README.md) | Data Analysis with Databases and SQL | Rank restaurants by city in SQLite | [Swiggy restaurants](../../Sprint%202%20-%20SQL%20Data%20Analysis/data/restaurants.csv) | [Notebook](../../Sprint%202%20-%20SQL%20Data%20Analysis/Sprint2_Solution_Simplified.ipynb) |
+| [3](sprint-03-python-fundamentals/README.md) | Python Fundamentals and Programming | Build a Python sales processor | [Sneaker Sales transactions](../../datasets/Sneaker%20Sales/sales.csv) | [Notebook](../../batches/batch-03/sprint-03-python-fundamentals/Sprint3_Solution_Simplified.ipynb) |
+| [4](sprint-04-python-eda/README.md) | Data Cleaning, Exploratory Data Analysis and Visualization with Python | Clean and visualize movie ratings, votes and box office data | [IMDb movie metadata](../../Sprint%203%20-%20Python%20Data%20Analysis/data/movies.csv) | [Notebook](../../Sprint%203%20-%20Python%20Data%20Analysis/Sprint3_Solution_Simplified.ipynb) |
+| [5](sprint-05-power-bi/README.md) | Data Dashboarding and Business Intelligence | Build an interactive Power BI book dashboard | [Goodreads books](../../Sprint%204%20-%20Power%20BI%20Dashboarding/data/goodreads_cleaned.csv) | [Power BI guide](../../Sprint%204%20-%20Power%20BI%20Dashboarding/Sprint4_PowerBI_StepByStep_Guide.md) |
+| [6](sprint-06-regression/README.md) | Supervised Machine Learning – Regression | Estimate annual customer revenue | [Subscription revenue profiles](../../Sprint%205%20-%20Supervised%20Machine%20Learning/data/customer_churn_revenue.csv) | [Notebook](../../batches/batch-03/sprint-06-regression/Sprint6_Solution_Simplified.ipynb) |
+| [7](sprint-07-classification/README.md) | Supervised Machine Learning – Classification | Predict telecom churn with logistic regression | [Telco Customer Churn](../../datasets/Telco-Customer-Churn.csv) | [Notebook](../../batches/batch-03/sprint-07-classification/Sprint7_Solution_Simplified.ipynb) |
+| [8](sprint-08-segmentation/README.md) | Unsupervised Machine Learning | Profile shoppers with K-Means | [Customer RFM and reviews](../../Sprint%206%20-%20Unsupervised%20%26%20Ensemble%20Learning/data/customer_reviews_segments.csv) | [Notebook](../../batches/batch-03/sprint-08-segmentation/Sprint8_Solution_Simplified.ipynb) |
+| [9](sprint-09-ensembles/README.md) | Ensemble Learning, Model Evaluation and Optimization | Compare churn ensembles using mobile usage records | [UCI Iranian Churn](../../batches/batch-03/sprint-09-ensembles/data/iranian_churn.csv) | [Notebook](../../batches/batch-03/sprint-09-ensembles/Sprint9_Solution_Simplified.ipynb) |
+| [10](sprint-10-ann/README.md) | Neural Network Fundamentals and Artificial Neural Networks (ANN) | Predict purchases with an ANN | [UCI Online Shoppers](../../batches/batch-03/sprint-10-ann/data/online_shoppers_intention.csv) | [Notebook](../../batches/batch-03/sprint-10-ann/Sprint10_Solution_Simplified.ipynb) |
+| [11](sprint-11-cnn/README.md) | Deep Learning – Convolutional Neural Networks (CNN) | Classify fresh and rotten apples with a CNN | [Apple freshness photographs](../../batches/batch-03/sprint-11-cnn/data/manifest.csv) | [Notebook](../../batches/batch-03/sprint-11-cnn/Sprint11_Solution_Simplified.ipynb) |
+| [12](sprint-12-rnn-lstm-gru/README.md) | Deep Learning – Recurrent Neural Networks (RNN, LSTM and GRU) | Classify review sentiment with RNN, LSTM and GRU | [Keras IMDb review text](https://keras.io/api/datasets/imdb/) | [Notebook](../../batches/batch-03/sprint-12-rnn-lstm-gru/Sprint12_Solution_Simplified.ipynb) |
 
-The new code separates tasks that were combined in old sprints: regression/classification, clustering/ensembles, and ANN/CNN/recurrent models. Original notebooks are unchanged. Sprints 7 and 9 reproduce the same churn feature list and held-out split. Learned preprocessing stays inside training-only fitting or cross-validation pipelines; neural checkpoints are selected on validation data.
+Sprint 4 explores movie attributes. Sprint 12 trains on a separate corpus of written reviews. Sprints 7 and 9 each have their own churn dataset and evaluation split.
 
-See [setup](SETUP.md), [data provenance](DATA_SOURCES.md), and [execution evidence and limits](VALIDATION.md).
+[Curriculum](README.md)

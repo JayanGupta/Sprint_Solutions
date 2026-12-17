@@ -9,7 +9,6 @@
 | Detail | Info |
 |--------|------|
 | **Self-Paced Content** | Neural Network Fundamentals |
-| **Live Session Duration** | 1.5 – 1.75 hours (90–105 minutes) |
 | **Dataset** | `apple_quality.csv` (4,000 physical sensor readings) |
 | **Tools Required** | Python 3, Jupyter Notebook, PyTorch (`torch`), scikit-learn, pandas, matplotlib, seaborn |
 | **Difficulty** | Intermediate (Freshers entering Deep Learning) |
@@ -38,18 +37,6 @@ Your objective is to design, train, and deploy an **Artificial Neural Network (M
 | `Ripeness` | Color spectrum ripeness index | Float |
 | `Acidity` | Chemical pH acidity indicator | Float |
 | `Quality` | Quality grade label: `good` or `bad` | Categorical / Binary |
-
-## ⏱️ Lecture Timeline (90–105 min)
-| Time | Section | What You'll Cover |
-|------|---------|-------------------|
-| 0–12 min | **Q1: Dataset Loading & Sensor Audit** | Load telemetry, audit distributions, check target balance |
-| 12–24 min | **Q2: Scaling & Gradient Convergence** | Why unscaled inputs distort loss surfaces, `StandardScaler` |
-| 24–36 min | **Q3: PyTorch Tensors & DataLoaders** | Tensor concepts, Mini-Batch loading (`batch_size=32`), shuffling |
-| 36–52 min | **Q4: MLP Architecture Design** | Input (7) -> Dense (32, ReLU) -> Dense (16, ReLU) -> Output (1, Sigmoid) |
-| 52–65 min | **Q5: Loss Function & Optimizer** | Binary Cross-Entropy Loss formula, Adam optimizer with learning rate |
-| 65–80 min | **Q6: The Deep Learning Training Loop** | 4-step loop: forward, loss, backward, step; plot convergence curves |
-| 80–92 min | **Q7: Holdout Test Evaluation** | Confusion Matrix, Classification Report, Precision, Recall, F1 |
-| 92–105 min | **Q8: Real-Time Conveyor Inference** | Single-sample inference function, sorting logic, industrial takeaways |
 
 ## 🚀 Setup Instructions
 ```bash

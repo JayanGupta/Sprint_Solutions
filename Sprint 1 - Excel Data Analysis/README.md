@@ -9,7 +9,6 @@
 | Detail | Info |
 |--------|------|
 | **Self-Paced Content** | Foundation of Data Analysis with Excel |
-| **Live Session Duration** | 1.5 – 1.75 hours |
 | **Dataset** | `myntra.xlsx` — 24,324 Myntra product listings |
 | **Tools Required** | Microsoft Excel / Google Sheets |
 | **Difficulty** | Beginner (Freshers) |

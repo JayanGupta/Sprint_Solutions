@@ -1,10 +1,23 @@
-# Batch 3 data provenance
+# Batch 3 data sources
 
-## Existing repository teaching data
+- Sprint 1 · [Myntra fashion listings](../../Sprint%201%20-%20Excel%20Data%20Analysis/data/myntra.xlsx)
+- Sprint 2 · [Swiggy restaurants](../../Sprint%202%20-%20SQL%20Data%20Analysis/data/restaurants.csv)
+- Sprint 3 · [Sneaker Sales transactions](../../datasets/Sneaker%20Sales/sales.csv)
+- Sprint 4 · [IMDb movie metadata](../../Sprint%203%20-%20Python%20Data%20Analysis/data/movies.csv)
+- Sprint 5 · [Goodreads books](../../Sprint%204%20-%20Power%20BI%20Dashboarding/data/goodreads_cleaned.csv)
+- Sprint 6 · [Subscription revenue profiles](../../Sprint%205%20-%20Supervised%20Machine%20Learning/data/customer_churn_revenue.csv)
+- Sprint 7 · [Telco Customer Churn](../../datasets/Telco-Customer-Churn.csv)
+- Sprint 8 · [Customer RFM and reviews](../../Sprint%206%20-%20Unsupervised%20%26%20Ensemble%20Learning/data/customer_reviews_segments.csv)
+- Sprint 9 · [UCI Iranian Churn](../../batches/batch-03/sprint-09-ensembles/data/iranian_churn.csv)
+- Sprint 10 · [UCI Online Shoppers](../../batches/batch-03/sprint-10-ann/data/online_shoppers_intention.csv)
+- Sprint 11 · [Apple freshness photographs](../../batches/batch-03/sprint-11-cnn/data/manifest.csv)
+- Sprint 12 · [Keras IMDb review text](https://keras.io/api/datasets/imdb/)
 
-- **Sprints 1–5:** `datasets/Sneaker Sales/`: sales, products, and customers. Existing source values are unchanged. The 50 sales rows have one unique SaleID per row. Notebook exports prepare analysis/reporting tables; they are not additional observed data.
-- **Sprints 6, 7, 9:** original Sprint 5 `customer_churn_revenue.csv`. The repository provides customer profile, churn, and annual-revenue teaching labels without an observation/outcome timestamp. Report associations/estimation rather than claiming a validated future prediction window.
-- **Sprint 8:** original Sprint 6 `customer_reviews_segments.csv`, using only the three RFM columns for clustering.
+Sprint 6 estimates annual revenue from subscription profiles. Sprint 7 uses Telco account data. Neither source defines a future prediction window.
+
+## Sprint 9 · Mobile usage
+
+[Iranian Churn (2020), UCI Machine Learning Repository](https://doi.org/10.24432/C5JW3Z), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The bundled CSV preserves the original fields and records with normalized line endings. The notebook simplifies header spacing, excludes contradictory labels for identical input profiles and keeps one row per remaining profile. These results apply to that filtered sample.
 
 ## Sprint 10: purchase labels from UCI
 

@@ -243,17 +243,3 @@ Insert 4 **Card** visuals side-by-side:
 1. **Fiction & Fantasy Lead the Flywheel**: Fiction and Fantasy capture the highest volume of total reviews and ratings.
 2. **The Sweet Spot for Page Count**: Optimal reader satisfaction occurs between 320 and 420 pages.
 3. **Author Stickiness**: Prolific series authors drive exponential rating accumulation compared to standalone authors.
-
----
-
-## 🏁 Teaching & Code-Along Timeline (90–105 Minutes)
-
-| Timing | Focus Area | Learning Objective |
-|:---|:---|:---|
-| **00 – 15 min** | ETL & Power Query | Ingest CSV, handle dirty strings, types, and split columns |
-| **15 – 30 min** | Data Modeling | Star schema concepts, Dimension vs Fact, Measure Table |
-| **30 – 50 min** | DAX Measure Engineering | Calculate Aggregates, Divides, Calculate Filters, % Rates |
-| **50 – 70 min** | Visual Building | KPI Cards, Bar Charts, Donut Charts, Line Trends |
-| **70 – 85 min** | Advanced Analytics | Scatter Plots, Conditional Formatting, Matrices |
-| **85 – 95 min** | Interactivity & Slicers | Cross-filtering, Slicer configuration, Sync slicers |
-| **95 – 105 min** | Storytelling & Q&A | Executive review, business takeaways, student challenge |

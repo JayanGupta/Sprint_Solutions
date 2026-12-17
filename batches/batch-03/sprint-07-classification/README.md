@@ -1,17 +1,9 @@
-# Batch 3 · Sprint 7 · Session 7
+# Batch 3 · Sprint 7 · Predict telecom churn with logistic regression
 
-**Self-paced content:** Supervised Machine Learning – Classification  
-**Live project class:** Customer Churn Prediction  
-**Release date / session date:** TBD / TBD
+**Self-paced content:** Supervised Machine Learning – Classification
 
-## Start the solution
+[Notebook](../../../batches/batch-03/sprint-07-classification/Sprint7_Solution_Simplified.ipynb) · [Telco Customer Churn](../../../datasets/Telco-Customer-Churn.csv)
 
-Open [Sprint7_Solution_Simplified.ipynb](Sprint7_Solution_Simplified.ipynb) and run the cells from top to bottom. This sprint has its own complete code, explanations, and outputs; no prior sprint notebook must be executed first.
+Explore how contract and service features relate to the churn label. Use the training folds to compare outreach thresholds.
 
-**Included:** Standalone churn notebook.
-
-**Data and scope:** Existing customer profiles and churn labels.
-
-Generated files go to this sprint's `outputs/` folder.
-
-[Setup and dependencies](../SETUP.md) · [Data sources](../DATA_SOURCES.md) · [Validation](../VALIDATION.md) · [Batch 3 curriculum](../README.md)
+[Setup](../SETUP.md) · [Curriculum](../README.md)

@@ -1,18 +1,18 @@
 # Batch 3 classroom checks
 
-Each notebook ran in a separate Python kernel on CPU. The table summarizes the saved run. Model results may vary by environment. Excel and Power BI checks cover the input tables and reference calculations. The desktop interface steps were not run.
+The ten notebooks have saved or independently verified runs. The shared SQL and Python analysis notebooks were checked in temporary copies. Excel and Power BI were checked against their data files without running the desktop interfaces. Results can vary with the environment.
 
 | Sprint | Result and discussion prompt |
 | --- | --- |
-| [1](sprint-01-excel/Sprint1_Solution_Simplified.ipynb) | The 50 sales contain 100 units. Revenue divided by order count gives 749,900 / 50 = 14,998. Try filtering Hiking and check its subtotal of 199,975 against the category PivotTable. |
-| [2](sprint-02-sql/Sprint2_Solution_Simplified.ipynb) | Hiking leads with 199,975 in sales. Why might the product with rank 1 in a small category earn less than a product with rank 2 in Hiking? Compare the revenue columns before recommending a promotion. |
+| [1](../../Sprint%201%20-%20Excel%20Data%20Analysis/Sprint1_Excel_StepByStep_Guide.md) | Myntra has 24,324 listings. The workbook and guide are linked together. |
+| [2](../../Sprint%202%20-%20SQL%20Data%20Analysis/Sprint2_Solution_Simplified.ipynb) | The original Swiggy notebook ran against 61,425 restaurant records. |
 | [3](sprint-03-python-fundamentals/Sprint3_Solution_Simplified.ipynb) | All 50 source rows pass validation. The two deliberate errors show why a clean source alone cannot test the reject path. Try a negative quantity and inspect the rejection reason. |
-| [4](sprint-04-python-eda/Sprint4_Solution_Simplified.ipynb) | Hiking leads the five categories, and 44 distinct customers account for 50 orders. With just 50 observations, a single large sale can change the ranking. Compare the top two categories by units as well as revenue. |
-| [5](sprint-05-power-bi/Sprint5_Solution_Simplified.ipynb) | Check the four cards against 749,900 in sales, 50 orders, 100 units and 14,998 per order. Select Hiking. Revenue should fall to 199,975. If it stays fixed, check the product relationship and slicer interaction. |
+| [4](../../Sprint%203%20-%20Python%20Data%20Analysis/Sprint3_Solution_Simplified.ipynb) | The original movie analysis ran through the cleaned CSV export. Movie metadata is separate from the text reviews in Sprint 12. |
+| [5](../../Sprint%204%20-%20Power%20BI%20Dashboarding/Sprint4_PowerBI_StepByStep_Guide.md) | The Goodreads dashboard guide uses a file with 25,000 book records. |
 | [6](sprint-06-regression/Sprint6_Solution_Simplified.ipynb) | Linear regression reduces mean absolute error from about 360 to 248 revenue units per customer. The residuals show how far individual estimates can miss. What information would you need to test next year’s revenue? |
-| [7](sprint-07-classification/Sprint7_Solution_Simplified.ipynb) | At a 0.5 threshold, recall is about 52%. Nearly half of churners would receive no alert. Use the training-fold table to explain how lowering the threshold changes outreach volume. |
+| [7](../../batches/batch-03/sprint-07-classification/Sprint7_Solution_Simplified.ipynb) | Telco logistic regression scored 0.835 ROC-AUC on held-out subscribers. |
 | [8](sprint-08-segmentation/Sprint8_Solution_Simplified.ipynb) | The three groups suggest different experiments. Offer early access to frequent buyers, test a reminder for the group averaging 257 days since a purchase, and test a second-order incentive for the mid-frequency group. Measure lift against a control group. |
-| [9](sprint-09-ensembles/Sprint9_Solution_Simplified.ipynb) | Gradient boosting scored about 0.798 ROC-AUC alongside 0.792 for logistic regression on the same customers. The small difference could vary with the sample. Check whether the extra churners found justify the additional alerts. |
+| [9](../../batches/batch-03/sprint-09-ensembles/Sprint9_Solution_Simplified.ipynb) | The tuned random forest scored 0.975 ROC-AUC on held-out Iranian mobile profiles. The logistic baseline on the same split scored 0.928. |
 | [10](sprint-10-ann/Sprint10_Solution_Simplified.ipynb) | Average precision was about 0.34 for the ANN and 0.33 for logistic regression. Class weighting affects the scores. Check calibration before interpreting a score as a purchase probability. |
 | [11](sprint-11-cnn/Sprint11_Solution_Simplified.ipynb) | The CNN classified 9 of 13 test photographs correctly, compared with 6 for the majority rule. One additional error would change accuracy by nearly eight percentage points. Inspect the mismatched rows and consider lighting and background. |
 | [12](sprint-12-rnn-lstm-gru/Sprint12_Solution_Simplified.ipynb) | The GRU led the three recurrent models on validation average precision. On the held-out reviews, its ROC-AUC was 0.623 and the word-count baseline scored 0.835. Individual words can carry strong sentiment signals. To investigate the gap, vary the sequence length on validation data and reserve fresh reviews for a new final comparison. |

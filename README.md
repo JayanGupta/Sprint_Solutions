@@ -10,7 +10,7 @@ Start with your batch page: original solution-folder numbers differ from Batch 3
 
 [Batch organization](batches/README.md) · [Original schedule reference](batches/legacy-schedule.md) · [Batch 3 solution mapping](batches/batch-03/CONTENT_MAPPING.md)
 
-Batch 3 now includes twelve standalone step-by-step solution notebooks, plus Excel and Power BI walkthroughs. See [setup](batches/batch-03/SETUP.md), [data sources](batches/batch-03/DATA_SOURCES.md), and [validation](batches/batch-03/VALIDATION.md). The original library below retains its eight legacy projects.
+Batch 3 uses a different dataset in each of its twelve projects. The Excel, SQL, Python analysis and Power BI sessions use the original solutions. See [setup](batches/batch-03/SETUP.md), [data sources](batches/batch-03/DATA_SOURCES.md), and [validation](batches/batch-03/VALIDATION.md). The original library below retains its eight legacy projects.
 
 ---
 
@@ -69,7 +69,7 @@ This repository acts as a **ready-to-teach, live-coding classroom and self-study
 
 ### Core Curriculum Highlights
 * **Industry Pipeline Progression**: Progresses seamlessly from foundational data analytics (Excel, SQL, Python, Power BI) to advanced machine learning and deep learning architectures (Scikit-Learn, PyTorch).
-* **Bite-Sized Pedagogical Design**: Step-by-step executable solution notebooks and markdown guides built for interactive live-coding sessions (1.5 to 1.75 hours per sprint).
+* **Bite-Sized Pedagogical Design**: Step-by-step executable solution notebooks and markdown guides built for interactive live-coding sessions.
 * **Real-World Business Scenarios**: Each sprint simulates an actual industry role — from Junior E-Commerce Analyst and Swiggy Data Analyst to ML Engineer and Deep Learning NLP Specialist.
 * **Centralized Datasets Hub**: All benchmark inputs and raw data files are preserved in a dedicated `datasets/` root folder for instant resets and standalone practice.
 * **Modern Deep Learning Focus**: Native PyTorch implementations featuring Multi-Layer Perceptrons (MLPs), learnable word embeddings, tensor operations, and backpropagation workflows.
@@ -265,4 +265,3 @@ Give a star if this repository helped your learning journey or classroom instruc
 <img src="https://forthebadge.com/images/badges/open-source.svg" />
 
 </div>
-

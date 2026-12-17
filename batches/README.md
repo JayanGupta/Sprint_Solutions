@@ -8,9 +8,9 @@
 
 Batch numbers are neutral identifiers until official cohort names are supplied. Batch 1 and Batch 2 intentionally share the original curriculum and the same available solution library; distinct historical copies were not supplied.
 
-Each Batch 3 sprint contains one project-based session with a standalone solution notebook; Excel and Power BI also have solved manual walkthroughs. Session dates and content-release dates for Batch 3 are TBD. The dated schedule supplied for the old curriculum is retained as a reference, not assigned to both historical cohorts.
+Each Batch 3 sprint contains one project-based session with its own dataset. Session dates and content-release dates for Batch 3 are TBD. The dated schedule supplied for the old curriculum is retained as a reference, not assigned to both historical cohorts.
 
-Original `Sprint 1` through `Sprint 8` folders remain the canonical shared solutions, preserving notebook data paths and existing links. Legacy batch guides link to the original files. Batch 3 provides its own standalone code and reads the relevant shared data without changing the originals. Original folder numbers are legacy numbers: use the selected batch page to find the correct new sprint.
+Original `Sprint 1` through `Sprint 8` folders remain the canonical shared solutions, preserving notebook data paths and existing links. Legacy batch guides link to the original files. Batch 3 links to four original solutions and adds eight dedicated notebooks. Original folder numbers are legacy numbers: use the selected batch page to find the correct new sprint.
 
 Legacy Sprint 9–12 solutions are maintained elsewhere and are deliberately omitted here. Batch 3 has no Generative AI sessions.
 

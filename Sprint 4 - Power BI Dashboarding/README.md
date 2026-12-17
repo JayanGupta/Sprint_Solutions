@@ -9,7 +9,6 @@
 | Detail | Info |
 |--------|------|
 | **Self-Paced Content** | Data Dashboarding and Business Intelligence |
-| **Live Session Duration** | 1.5 – 1.75 hours (90–105 minutes) |
 | **Dataset** | `good_read.csv` (89,000+ raw books) / `goodreads_cleaned.csv` (25,000 curated books) |
 | **Tools Required** | Microsoft Power BI Desktop (Free) |
 | **Difficulty** | Beginner to Intermediate (Freshers) |
@@ -40,16 +39,6 @@ You will build an **executive-ready, interactive Power BI Dashboard** using the 
 | `book_format` | Format (Paperback, Hardcover, Kindle, etc.) | Text |
 | `publish_year` | Year first published | Whole Number |
 | `genre` | Primary genre category | Text |
-
-## ⏱️ Lecture Timeline (90–105 min)
-| Time | Section | What You'll Cover |
-|------|---------|-------------------|
-| 0–15 min | **Q1: Data Ingestion & Power Query** | Load CSV, audit datatypes, split delimiter columns, fix nulls |
-| 15–30 min | **Q2: Data Modeling & Schema** | Star Schema theory, Fact vs Dimension, Dedicated Measure Table |
-| 30–50 min | **Q3: DAX Measure Engineering** | `COUNTROWS`, `SUM`, `AVERAGE`, `DIVIDE`, `CALCULATE`, formatting |
-| 50–70 min | **Q4–Q5: Executive Visuals** | Headline KPI summary cards, Clustered horizontal bar charts, Donut charts |
-| 70–85 min | **Q6–Q7: Trend & Matrix Analysis** | Historical publishing line chart, Author leaderboard table, Scatter plot |
-| 85–105 min | **Q8: Interactivity & Takeaways** | Slicers, cross-filtering, drill-throughs, business insights summary |
 
 ## 🚀 Setup Instructions
 1. Download and install **Microsoft Power BI Desktop** (free from the Microsoft Store or powerbi.microsoft.com).

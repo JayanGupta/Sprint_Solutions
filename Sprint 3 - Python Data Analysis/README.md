@@ -9,7 +9,6 @@
 | Detail | Info |
 |--------|------|
 | **Self-Paced Content** | Python Fundamentals, Data, and Foundation of Data Analysis |
-| **Live Session Duration** | 1.5 – 1.75 hours |
 | **Dataset** | `movies.csv` — ~20,000 IMDb movie listings |
 | **Tools Required** | Python 3, Jupyter Notebook, pandas, matplotlib, seaborn |
 | **Difficulty** | Beginner (Freshers) |
@@ -40,18 +39,6 @@ You are a **Data Analyst at a movie streaming platform**. Clean ~20,000 messy IM
 | `directors_name` | Director name(s) | Text |
 | `stars_name` | Lead actor name(s) | Text |
 | `description` | Plot summary | Text |
-
-## ⏱️ Lecture Timeline (90–105 min)
-| Time | Section | What You'll Cover |
-|------|---------|-------------------|
-| 0–10 min | **Q1: Data Loading** | Load CSV, inspect shape, dtypes, missing values |
-| 10–25 min | **Q2: String Cleaning** | Regex, str.replace, type conversion |
-| 25–35 min | **Q3: Missing Values** | fillna, dropna strategies |
-| 35–50 min | **Q4: Feature Engineering** | Split genre, decade bins, rating buckets |
-| 50–65 min | **Q5: GroupBy EDA** | Genre stats, decade trends, top directors |
-| 65–75 min | **Q6: Outlier Detection** | 1.5 × IQR rule on duration and votes |
-| 75–95 min | **Q7: Visualization** | Histograms, boxplots, bar charts, heatmaps |
-| 95–105 min | **Q8: Export & Wrap-up** | Save cleaned CSV, key takeaways |
 
 ## 🚀 Setup Instructions
 ```bash

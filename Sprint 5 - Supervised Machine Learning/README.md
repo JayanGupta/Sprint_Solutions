@@ -9,7 +9,6 @@
 | Detail | Info |
 |--------|------|
 | **Self-Paced Content** | Supervised Machine Learning |
-| **Live Session Duration** | 1.5 – 1.75 hours (90–105 minutes) |
 | **Dataset** | `customer_churn_revenue.csv` (5,000 customer profiles) |
 | **Tools Required** | Python 3, Jupyter Notebook, scikit-learn, pandas, seaborn, matplotlib |
 | **Difficulty** | Intermediate (Freshers entering Machine Learning) |
@@ -42,18 +41,6 @@ You are a **Data Scientist at an E-Commerce Subscription Platform**. Customer ac
 | `total_charges` | Cumulative historical charges paid (₹) | Float |
 | `churn` | Target 1: Churn status (0 = Retained, 1 = Churned) | Binary (0/1) |
 | `annual_revenue` | Target 2: Forecasted future annual spending (₹) | Continuous Float |
-
-## ⏱️ Lecture Timeline (90–105 min)
-| Time | Section | What You'll Cover |
-|------|---------|-------------------|
-| 0–10 min | **Q1: Data Loading & Audit** | Load CSV, audit shapes, nulls, target balance (retained vs churned) |
-| 10–25 min | **Q2: Feature Engineering & Preprocessing** | One-Hot Encoding (`pd.get_dummies`), feature scaling theory (`StandardScaler`) |
-| 25–35 min | **Q3: Train/Test Split** | Data partitioning (80/20), stratified splitting, preventing data leakage |
-| 35–50 min | **Q4: Classification (Churn)** | Logistic Regression theory, Sigmoid activation, decision threshold |
-| 50–65 min | **Q5: Classification Evaluation** | Confusion Matrix, Precision, Recall, F1-Score, ROC-AUC score |
-| 65–75 min | **Q6: Regression (Revenue)** | Linear Regression model fitting, line of best fit |
-| 75–85 min | **Q7: Regression Evaluation** | Mean Absolute Error (MAE), RMSE, and $R^2$ Score |
-| 85–105 min | **Q8: Model Interpretation & Strategy** | Feature importance/coefficients, executive takeaways, ROI analysis |
 
 ## 🚀 Setup Instructions
 ```bash

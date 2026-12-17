@@ -1,17 +1,9 @@
-# Batch 3 · Sprint 2 · Session 2
+# Batch 3 · Sprint 2 · Rank restaurants by city in SQLite
 
-**Self-paced content:** Data Analysis with Databases and SQL  
-**Live project class:** Analyzing the E-Commerce Dataset in SQL  
-**Release date / session date:** TBD / TBD
+**Self-paced content:** Data Analysis with Databases and SQL
 
-## Start the solution
+[Notebook](../../../Sprint%202%20-%20SQL%20Data%20Analysis/Sprint2_Solution_Simplified.ipynb) · [Swiggy restaurants](../../../Sprint%202%20-%20SQL%20Data%20Analysis/data/restaurants.csv)
 
-Open [Sprint2_Solution_Simplified.ipynb](Sprint2_Solution_Simplified.ipynb) and run the cells from top to bottom. This sprint has its own complete code, explanations, and outputs; no prior sprint notebook must be executed first.
+Run the notebook from the original SQL folder. It reads restaurants.csv and writes its SQLite database and reports in data/.
 
-**Included:** Complete SQL notebook.
-
-**Data and scope:** Existing Sneaker Sales retail tables.
-
-Generated files go to this sprint's `outputs/` folder.
-
-[Setup and dependencies](../SETUP.md) · [Data sources](../DATA_SOURCES.md) · [Validation](../VALIDATION.md) · [Batch 3 curriculum](../README.md)
+[Setup](../SETUP.md) · [Curriculum](../README.md)
