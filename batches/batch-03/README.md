@@ -1,20 +1,31 @@
-# Batch 3 · Data science in 12 projects
+# Batch 03 · Original curriculum
 
-Each session uses a different dataset. Open a sprint for instructions or go straight to its solution. Dates are TBD.
+Choose a sprint for the lesson notes or open the solution directly. Sprints 9–12 are listed for reference and their solutions are maintained separately.
 
 | Sprint | Self-paced content | Live project | Dataset | Solution |
 | --- | --- | --- | --- | --- |
-| [1](sprint-01-excel/README.md) | Foundations of Data Analysis with Excel | Analyze prices and discounts in Excel | [Myntra fashion listings](../../Sprint%201%20-%20Excel%20Data%20Analysis/data/myntra.xlsx) | [Excel guide](../../Sprint%201%20-%20Excel%20Data%20Analysis/Sprint1_Excel_StepByStep_Guide.md) |
-| [2](sprint-02-sql/README.md) | Data Analysis with Databases and SQL | Rank restaurants by city in SQLite | [Swiggy restaurants](../../Sprint%202%20-%20SQL%20Data%20Analysis/data/restaurants.csv) | [Notebook](../../Sprint%202%20-%20SQL%20Data%20Analysis/Sprint2_Solution_Simplified.ipynb) |
-| [3](sprint-03-python-fundamentals/README.md) | Python Fundamentals and Programming | Build a Python sales processor | [Sneaker Sales transactions](../../datasets/Sneaker%20Sales/sales.csv) | [Notebook](../../batches/batch-03/sprint-03-python-fundamentals/Sprint3_Solution_Simplified.ipynb) |
-| [4](sprint-04-python-eda/README.md) | Data Cleaning, Exploratory Data Analysis and Visualization with Python | Clean and visualize movie ratings, votes and box office data | [IMDb movie metadata](../../Sprint%203%20-%20Python%20Data%20Analysis/data/movies.csv) | [Notebook](../../Sprint%203%20-%20Python%20Data%20Analysis/Sprint3_Solution_Simplified.ipynb) |
-| [5](sprint-05-power-bi/README.md) | Data Dashboarding and Business Intelligence | Build an interactive Power BI book dashboard | [Goodreads books](../../Sprint%204%20-%20Power%20BI%20Dashboarding/data/goodreads_cleaned.csv) | [Power BI guide](../../Sprint%204%20-%20Power%20BI%20Dashboarding/Sprint4_PowerBI_StepByStep_Guide.md) |
-| [6](sprint-06-regression/README.md) | Supervised Machine Learning – Regression | Estimate annual customer revenue | [Subscription revenue profiles](../../Sprint%205%20-%20Supervised%20Machine%20Learning/data/customer_churn_revenue.csv) | [Notebook](../../batches/batch-03/sprint-06-regression/Sprint6_Solution_Simplified.ipynb) |
-| [7](sprint-07-classification/README.md) | Supervised Machine Learning – Classification | Predict telecom churn with logistic regression | [Telco Customer Churn](../../datasets/Telco-Customer-Churn.csv) | [Notebook](../../batches/batch-03/sprint-07-classification/Sprint7_Solution_Simplified.ipynb) |
-| [8](sprint-08-segmentation/README.md) | Unsupervised Machine Learning | Profile shoppers with K-Means | [Customer RFM and reviews](../../Sprint%206%20-%20Unsupervised%20%26%20Ensemble%20Learning/data/customer_reviews_segments.csv) | [Notebook](../../batches/batch-03/sprint-08-segmentation/Sprint8_Solution_Simplified.ipynb) |
-| [9](sprint-09-ensembles/README.md) | Ensemble Learning, Model Evaluation and Optimization | Compare churn ensembles using mobile usage records | [UCI Iranian Churn](../../batches/batch-03/sprint-09-ensembles/data/iranian_churn.csv) | [Notebook](../../batches/batch-03/sprint-09-ensembles/Sprint9_Solution_Simplified.ipynb) |
-| [10](sprint-10-ann/README.md) | Neural Network Fundamentals and Artificial Neural Networks (ANN) | Predict purchases with an ANN | [UCI Online Shoppers](../../batches/batch-03/sprint-10-ann/data/online_shoppers_intention.csv) | [Notebook](../../batches/batch-03/sprint-10-ann/Sprint10_Solution_Simplified.ipynb) |
-| [11](sprint-11-cnn/README.md) | Deep Learning – Convolutional Neural Networks (CNN) | Classify fresh and rotten apples with a CNN | [Apple freshness photographs](../../batches/batch-03/sprint-11-cnn/data/manifest.csv) | [Notebook](../../batches/batch-03/sprint-11-cnn/Sprint11_Solution_Simplified.ipynb) |
-| [12](sprint-12-rnn-lstm-gru/README.md) | Deep Learning – Recurrent Neural Networks (RNN, LSTM and GRU) | Classify review sentiment with RNN, LSTM and GRU | [Keras IMDb review text](https://keras.io/api/datasets/imdb/) | [Notebook](../../batches/batch-03/sprint-12-rnn-lstm-gru/Sprint12_Solution_Simplified.ipynb) |
+| [1](sprint-01-excel/README.md) | Foundation of Data Analysis with Excel | Analyzing the E-Commerce Dataset in Excel | [Myntra catalog](sprint-01-excel/data/myntra.xlsx) | [Guide](sprint-01-excel/Sprint1_Excel_StepByStep_Guide.md) |
+| [2](sprint-02-sql/README.md) | Data Analysis with Databases | Analyzing the E-Commerce Dataset in SQL | [Swiggy restaurants](sprint-02-sql/data/restaurants.csv) | [Notebook](sprint-02-sql/Sprint2_Solution_Simplified.ipynb) |
+| [3](sprint-03-python-eda/README.md) | Python Fundamentals, Data, and Foundation of Data Analysis | Building, Cleaning, and Analyzing an E-Commerce Dataset in Python | [IMDb movies](sprint-03-python-eda/data/movies.csv) | [Notebook](sprint-03-python-eda/Sprint3_Solution_Simplified.ipynb) |
+| [4](sprint-04-power-bi/README.md) | Data Dashboarding and Business Intelligence | Dashboarding the E-Commerce Dataset in Power BI | [Goodreads books](sprint-04-power-bi/data/goodreads_cleaned.csv) | [Guide](sprint-04-power-bi/Sprint4_PowerBI_StepByStep_Guide.md) |
+| [5](sprint-05-supervised-ml/README.md) | Supervised Machine Learning | Customer Churn & Revenue Prediction | [Subscription profiles](sprint-05-supervised-ml/data/customer_churn_revenue.csv) | [Notebook](sprint-05-supervised-ml/Sprint5_Solution_Simplified.ipynb) |
+| [6](sprint-06-unsupervised-ensemble/README.md) | Unsupervised & Ensemble Learning and Other ML Techniques | Customer Segmentation & Review Intelligence | [Customer RFM and reviews](sprint-06-unsupervised-ensemble/data/customer_reviews_segments.csv) | [Notebook](sprint-06-unsupervised-ensemble/Sprint6_Solution_Simplified.ipynb) |
+| [7](sprint-07-neural-networks/README.md) | Neural Network Fundamentals | Apple Grade Classifier | [Apple sensor data](sprint-07-neural-networks/data/apple_quality.csv) | [Notebook](sprint-07-neural-networks/Sprint7_Solution_Simplified.ipynb) |
+| [8](sprint-08-deep-learning/README.md) | Deep Learning | Review Sentiment Analysis | [Product reviews](sprint-08-deep-learning/data/product_reviews.csv) | [Notebook](sprint-08-deep-learning/Sprint8_Solution_Simplified.ipynb) |
+| 9 | Prompt Engineering | Learner Support Ticket Router | — | External |
+| 10 | Retrieval Augmented Generation | Chat With a PDF That Has Charts | — | External |
+| 11 | Agentic AI | Ticket Response Multi-Agent System | — | External |
+| 12 | Fine-tuning LLMs | Fine-tuning an LLM for Code Review | — | External |
 
-[Setup](SETUP.md) · [Solution mapping](CONTENT_MAPPING.md) · [Data sources](DATA_SOURCES.md) · [Validation](VALIDATION.md) · [All batches](../README.md)
+## Getting started
+
+For SQL and Python, install the [dependencies](requirements.txt) from the repository root and start JupyterLab.
+
+~~~bash
+python -m pip install -r batches/batch-03/requirements.txt
+jupyter lab
+~~~
+
+Open each notebook in its sprint folder and run the cells in order. The SQL and movie lessons refresh example files in the data folder. For Excel and Power BI, follow the guide with the matching workbook or CSV.
+
+[Original schedule](../legacy-schedule.md) · [All batches](../README.md)

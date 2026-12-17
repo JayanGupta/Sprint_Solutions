@@ -1,17 +1,13 @@
 # Choose your batch
 
-| Batch | Curriculum | Sessions | Start here |
-| --- | --- | --- | --- |
-| Batch 1 | Original: analytics, ML, deep learning, and Generative AI | 12 | [Batch 1](batch-01/README.md) |
-| Batch 2 | Original: analytics, ML, deep learning, and Generative AI | 12 | [Batch 2](batch-02/README.md) |
-| Batch 3 | Revised: analytics, ML, ANN, CNN, and recurrent deep learning | 12 | [Batch 3](batch-03/README.md) |
+| Batch | Curriculum | Solutions in this repository |
+| --- | --- | --- |
+| [Batch 02](batch-02/README.md) | Original programme | Sprints 1–8 |
+| [Batch 03](batch-03/README.md) | Original programme | Sprints 1–8 |
+| [Batch 04](batch-04/README.md) | Data science through deep learning | Sprints 1–12 |
 
-Batch numbers are neutral identifiers until official cohort names are supplied. Batch 1 and Batch 2 intentionally share the original curriculum and the same available solution library; distinct historical copies were not supplied.
+Batches 02 and 03 also list Sprints 9–12 in their schedules. Those solutions are hosted separately.
 
-Each Batch 3 sprint contains one project-based session with its own dataset. Session dates and content-release dates for Batch 3 are TBD. The dated schedule supplied for the old curriculum is retained as a reference, not assigned to both historical cohorts.
+Each sprint folder contains its own project files. Follow the local README for setup and data sources.
 
-Original `Sprint 1` through `Sprint 8` folders remain the canonical shared solutions, preserving notebook data paths and existing links. Legacy batch guides link to the original files. Batch 3 links to four original solutions and adds eight dedicated notebooks. Original folder numbers are legacy numbers: use the selected batch page to find the correct new sprint.
-
-Legacy Sprint 9–12 solutions are maintained elsewhere and are deliberately omitted here. Batch 3 has no Generative AI sessions.
-
-[Repository home](../README.md) · [Original schedule reference](legacy-schedule.md) · [Batch 3 solution mapping](batch-03/CONTENT_MAPPING.md)
+[Original schedule](legacy-schedule.md) · [Repository home](../README.md)
