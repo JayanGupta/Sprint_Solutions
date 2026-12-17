@@ -1,9 +1,25 @@
+# Sprint Solutions — Batch navigation
+
+| Cohort | Curriculum | Start here |
+| --- | --- | --- |
+| Batch 1 | Original 12-sprint curriculum; Sprint 9–12 solutions maintained elsewhere | [Batch 1](batches/batch-01/README.md) |
+| Batch 2 | Original 12-sprint curriculum; Sprint 9–12 solutions maintained elsewhere | [Batch 2](batches/batch-02/README.md) |
+| Batch 3 | Revised 12 sprints / 12 project sessions through deep learning; no Generative AI | [Batch 3](batches/batch-03/README.md) |
+
+Start with your batch page: original solution-folder numbers differ from Batch 3 sprint numbers. Existing notebooks and datasets remain shared in their original paths. Batch names are provisional; new cohort dates are TBD.
+
+[Batch organization](batches/README.md) · [Original schedule reference](batches/legacy-schedule.md) · [Batch 3 source mapping and preparation gaps](batches/batch-03/CONTENT_MAPPING.md)
+
+Batch 3 session guides identify reused material and the adaptations still needed, including purchase labels, an apple-image CNN dataset, and recurrent sentiment models. The original library below describes the eight existing source projects, not twelve newly completed solutions.
+
+---
+
 <div align="center">
 
 <br/>
 
 <!-- Animated Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:00d9ff&height=220&section=header&text=Sprint%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Production-Grade%20Curriculum%20%7C%20Sprints%201%20to%208&descSize=18&descAlignY=55&descColor=58a6ff" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:00d9ff&height=220&section=header&text=Sprint%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Shared%20Solution%20Library%20%7C%203%20Batches&descSize=18&descAlignY=55&descColor=58a6ff" width="100%"/>
 
 <br/>
 
@@ -62,7 +78,7 @@ This repository acts as a **ready-to-teach, live-coding classroom and self-study
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## Curriculum Sprint Suite
+## Shared Original Solution Library (Legacy Sprint Numbers)
 
 | Sprint | Domain & Focus | Real-World Challenge | Technologies | Key Artifacts |
 | :--- | :--- | :--- | :--- | :--- |
@@ -116,7 +132,7 @@ datasets/
 ```
 Sprint_Solutions/
 |-- README.md                                          # Master repository documentation
-|-- .gitignore                                         # Git ignore specifications
+|-- batches/                                          # Batch 1, Batch 2, and revised Batch 3 curricula
 |
 |-- datasets/                                          # Central benchmark data repository
 |   |-- airbnb.csv, CarDekho.csv, creditcard.zip, ...  # 20+ production datasets
