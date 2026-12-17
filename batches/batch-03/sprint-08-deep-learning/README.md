@@ -2,11 +2,11 @@
 
 # Reading customer feedback with embeddings
 
-![Python](https://img.shields.io/badge/Python-16566B) ![TensorFlow](https://img.shields.io/badge/TensorFlow-16566B) ![Keras](https://img.shields.io/badge/Keras-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-03/sprint-08-deep-learning/Sprint8_Solution_Simplified.ipynb)
+![Python](https://img.shields.io/badge/Python-16566B) ![TensorFlow](https://img.shields.io/badge/TensorFlow-16566B) ![Keras](https://img.shields.io/badge/Keras-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-03/sprint-08-deep-learning/Sprint_8_Solution.ipynb)
 
 Can a support team use a short product review to identify an unhappy buyer?
 
-[Open the worked solution](Sprint8_Solution_Simplified.ipynb) · [Explore the dataset](data/product_reviews.csv)
+[Open the worked solution](Sprint_8_Solution.ipynb) · [Explore the dataset](data/product_reviews.csv)
 
 ## Getting started
 

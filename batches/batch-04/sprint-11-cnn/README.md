@@ -2,11 +2,11 @@
 
 # Grading apples from photographs
 
-![Python](https://img.shields.io/badge/Python-16566B) ![TensorFlow](https://img.shields.io/badge/TensorFlow-16566B) ![Keras](https://img.shields.io/badge/Keras-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-11-cnn/Sprint11_Solution_Simplified.ipynb)
+![Python](https://img.shields.io/badge/Python-16566B) ![TensorFlow](https://img.shields.io/badge/TensorFlow-16566B) ![Keras](https://img.shields.io/badge/Keras-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-11-cnn/Sprint_11_Solution.ipynb)
 
 Can a camera flag a visibly rotten apple for inspection? Compare fresh and rotten fruit in a small labeled image collection.
 
-[Open the worked solution](Sprint11_Solution_Simplified.ipynb) · [Explore the dataset](data/apples.zip)
+[Open the worked solution](Sprint_11_Solution.ipynb) · [Explore the dataset](data/apples.zip)
 
 ## Getting started
 

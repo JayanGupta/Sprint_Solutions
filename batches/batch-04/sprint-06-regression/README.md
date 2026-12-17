@@ -2,11 +2,11 @@
 
 # Estimating annual revenue
 
-![Python](https://img.shields.io/badge/Python-16566B) ![scikit-learn](https://img.shields.io/badge/scikit--learn-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-06-regression/Sprint6_Solution_Simplified.ipynb)
+![Python](https://img.shields.io/badge/Python-16566B) ![scikit-learn](https://img.shields.io/badge/scikit--learn-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-06-regression/Sprint_6_Solution.ipynb)
 
 How closely can we estimate annual customer revenue from a subscription profile?
 
-[Open the worked solution](Sprint6_Solution_Simplified.ipynb) · [Explore the dataset](data/customer_churn_revenue.csv)
+[Open the worked solution](Sprint_6_Solution.ipynb) · [Explore the dataset](data/customer_churn_revenue.csv)
 
 ## Getting started
 

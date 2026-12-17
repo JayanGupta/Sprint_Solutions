@@ -2,11 +2,11 @@
 
 # Customer groups and review sentiment
 
-![Python](https://img.shields.io/badge/Python-16566B) ![scikit-learn](https://img.shields.io/badge/scikit--learn-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-03/sprint-06-unsupervised-ensemble/Sprint6_Solution_Simplified.ipynb)
+![Python](https://img.shields.io/badge/Python-16566B) ![scikit-learn](https://img.shields.io/badge/scikit--learn-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-03/sprint-06-unsupervised-ensemble/Sprint_6_Solution.ipynb)
 
 A marketing team wants useful customer segments and a way to prioritize negative feedback.
 
-[Open the worked solution](Sprint6_Solution_Simplified.ipynb) · [Explore the dataset](data/customer_reviews_segments.csv)
+[Open the worked solution](Sprint_6_Solution.ipynb) · [Explore the dataset](data/customer_reviews_segments.csv)
 
 ## Getting started
 

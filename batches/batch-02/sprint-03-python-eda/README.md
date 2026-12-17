@@ -2,11 +2,11 @@
 
 # Finding hidden gems on IMDb
 
-![Python](https://img.shields.io/badge/Python-16566B) ![Matplotlib](https://img.shields.io/badge/Matplotlib-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-02/sprint-03-python-eda/Sprint3_Solution_Simplified.ipynb)
+![Python](https://img.shields.io/badge/Python-16566B) ![Matplotlib](https://img.shields.io/badge/Matplotlib-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-02/sprint-03-python-eda/Sprint_3_Solution.ipynb)
 
 A streaming team wants strong films that have received relatively little attention. Build a shortlist from the movie catalog.
 
-[Open the worked solution](Sprint3_Solution_Simplified.ipynb) · [Explore the dataset](data/movies.csv)
+[Open the worked solution](Sprint_3_Solution.ipynb) · [Explore the dataset](data/movies.csv)
 
 ## Getting started
 

@@ -2,11 +2,11 @@
 
 # Who might leave a telecom service?
 
-![Python](https://img.shields.io/badge/Python-16566B) ![scikit-learn](https://img.shields.io/badge/scikit--learn-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-07-classification/Sprint7_Solution_Simplified.ipynb)
+![Python](https://img.shields.io/badge/Python-16566B) ![scikit-learn](https://img.shields.io/badge/scikit--learn-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-07-classification/Sprint_7_Solution.ipynb)
 
 A retention team can make only a limited number of calls. Find subscribers who may need attention.
 
-[Open the worked solution](Sprint7_Solution_Simplified.ipynb) · [Explore the dataset](data/Telco-Customer-Churn.csv)
+[Open the worked solution](Sprint_7_Solution.ipynb) · [Explore the dataset](data/Telco-Customer-Churn.csv)
 
 ## Getting started
 

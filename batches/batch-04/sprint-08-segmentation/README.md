@@ -2,11 +2,11 @@
 
 # Customer segmentation for a store
 
-![Python](https://img.shields.io/badge/Python-16566B) ![scikit-learn](https://img.shields.io/badge/scikit--learn-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-08-segmentation/Sprint8_Solution_Simplified.ipynb)
+![Python](https://img.shields.io/badge/Python-16566B) ![scikit-learn](https://img.shields.io/badge/scikit--learn-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-08-segmentation/Sprint_8_Solution.ipynb)
 
 Which groups of shoppers need different marketing offers? Use behaviour to find groups without a target label.
 
-[Open the worked solution](Sprint8_Solution_Simplified.ipynb) · [Explore the dataset](data/customer_reviews_segments.csv)
+[Open the worked solution](Sprint_8_Solution.ipynb) · [Explore the dataset](data/customer_reviews_segments.csv)
 
 ## Getting started
 

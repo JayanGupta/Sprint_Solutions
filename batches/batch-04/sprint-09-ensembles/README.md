@@ -2,11 +2,11 @@
 
 # Mobile churn with tree ensembles
 
-![Python](https://img.shields.io/badge/Python-16566B) ![scikit-learn](https://img.shields.io/badge/scikit--learn-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-09-ensembles/Sprint9_Solution_Simplified.ipynb)
+![Python](https://img.shields.io/badge/Python-16566B) ![scikit-learn](https://img.shields.io/badge/scikit--learn-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-09-ensembles/Sprint_9_Solution.ipynb)
 
 Can call failures, complaints and usage reveal churn more accurately than a single decision tree?
 
-[Open the worked solution](Sprint9_Solution_Simplified.ipynb) · [Explore the dataset](data/iranian_churn.csv)
+[Open the worked solution](Sprint_9_Solution.ipynb) · [Explore the dataset](data/iranian_churn.csv)
 
 ## Getting started
 

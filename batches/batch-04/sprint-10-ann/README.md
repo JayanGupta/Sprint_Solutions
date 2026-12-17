@@ -2,11 +2,11 @@
 
 # Will a shopper place an order?
 
-![Python](https://img.shields.io/badge/Python-16566B) ![TensorFlow](https://img.shields.io/badge/TensorFlow-16566B) ![Keras](https://img.shields.io/badge/Keras-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-10-ann/Sprint10_Solution_Simplified.ipynb)
+![Python](https://img.shields.io/badge/Python-16566B) ![TensorFlow](https://img.shields.io/badge/TensorFlow-16566B) ![Keras](https://img.shields.io/badge/Keras-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-10-ann/Sprint_10_Solution.ipynb)
 
 Identify visits that end in a purchase and assess whether a neural network beats a simpler model.
 
-[Open the worked solution](Sprint10_Solution_Simplified.ipynb) · [Explore the dataset](data/online_shoppers_intention.csv)
+[Open the worked solution](Sprint_10_Solution.ipynb) · [Explore the dataset](data/online_shoppers_intention.csv)
 
 ## Getting started
 

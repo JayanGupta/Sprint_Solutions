@@ -2,11 +2,11 @@
 
 # Grading apples with sensor readings
 
-![Python](https://img.shields.io/badge/Python-16566B) ![TensorFlow](https://img.shields.io/badge/TensorFlow-16566B) ![Keras](https://img.shields.io/badge/Keras-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-03/sprint-07-neural-networks/Sprint7_Solution_Simplified.ipynb)
+![Python](https://img.shields.io/badge/Python-16566B) ![TensorFlow](https://img.shields.io/badge/TensorFlow-16566B) ![Keras](https://img.shields.io/badge/Keras-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-03/sprint-07-neural-networks/Sprint_7_Solution.ipynb)
 
 Which apples should a packing line send to inspection? Predict a grade from seven physical measurements.
 
-[Open the worked solution](Sprint7_Solution_Simplified.ipynb) · [Explore the dataset](data/apple_quality.csv)
+[Open the worked solution](Sprint_7_Solution.ipynb) · [Explore the dataset](data/apple_quality.csv)
 
 ## Getting started
 

@@ -2,11 +2,11 @@
 
 # Python fundamentals in seven questions
 
-![Python](https://img.shields.io/badge/Python-16566B) ![Matplotlib](https://img.shields.io/badge/Matplotlib-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-03-python-fundamentals/Sprint3_Solution_Simplified.ipynb)
+![Python](https://img.shields.io/badge/Python-16566B) ![Matplotlib](https://img.shields.io/badge/Matplotlib-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-03-python-fundamentals/Sprint_3_Solution.ipynb)
 
 Start with small programming puzzles and finish by checking a sneaker store’s sales report. Questions 1–5 work without any data file.
 
-[Open the worked solution](Sprint3_Solution_Simplified.ipynb) · [Explore the dataset](data/sales.csv)
+[Open the worked solution](Sprint_3_Solution.ipynb) · [Explore the dataset](data/sales.csv)
 
 ## Getting started
 

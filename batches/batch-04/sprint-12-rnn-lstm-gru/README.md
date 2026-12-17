@@ -2,11 +2,11 @@
 
 # Does word order help us read a film review?
 
-![Python](https://img.shields.io/badge/Python-16566B) ![TensorFlow](https://img.shields.io/badge/TensorFlow-16566B) ![Keras](https://img.shields.io/badge/Keras-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-12-rnn-lstm-gru/Sprint12_Solution_Simplified.ipynb)
+![Python](https://img.shields.io/badge/Python-16566B) ![TensorFlow](https://img.shields.io/badge/TensorFlow-16566B) ![Keras](https://img.shields.io/badge/Keras-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-12-rnn-lstm-gru/Sprint_12_Solution.ipynb)
 
 Choose a sentiment model for a movie review site by testing three ways to remember earlier words.
 
-[Open the worked solution](Sprint12_Solution_Simplified.ipynb) · [Explore the dataset](data/reviews.json)
+[Open the worked solution](Sprint_12_Solution.ipynb) · [Explore the dataset](data/reviews.json)
 
 ## Getting started
 
