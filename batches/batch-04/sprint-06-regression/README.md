@@ -1,53 +1,56 @@
 [Batch 04](../../../README.md#batch-04) · Sprint 06
 
-# Estimating annual revenue
+# NYC taxi fare prediction
 
-![Python](https://img.shields.io/badge/Python-16566B) ![scikit-learn](https://img.shields.io/badge/scikit--learn-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-06-regression/Sprint_6_Solution.ipynb)
+![Python](https://img.shields.io/badge/Python-16566B) ![Linear regression](https://img.shields.io/badge/Linear%20regression-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-06-regression/Sprint_6_Solution.ipynb)
 
-How closely can we estimate annual customer revenue from a subscription profile?
+How closely can we estimate a completed ride’s meter fare from its distance and duration? Use earlier rides to predict the final week of January.
 
-[Open the worked solution](Sprint_6_Solution.ipynb) · [Explore the dataset](data/customer_churn_revenue.csv)
+[Open the solution](Sprint_6_Solution.ipynb) · [Data folder](data/)
 
-## Getting started
+### Before you start
 
-Open [the data folder](data/), select [customer_churn_revenue.csv](data/customer_churn_revenue.csv) and choose **Download raw file**. In Colab, use **Files → Upload**, then **Runtime → Run all**. For local use, put the file beside the notebook. Keep its original name.
+[Download **taxi_trips.csv**](https://raw.githubusercontent.com/JayanGupta/Sprint_Solutions/main/batches/batch-04/sprint-06-regression/data/taxi_trips.csv) from this sprint’s data folder. Keep the exact name.
 
-## What you will learn
+In Colab, open **Files → Upload**, choose **taxi_trips.csv**, then **Runtime → Run all**. Upload again after resetting the runtime. In VS Code or Jupyter, place the file beside this notebook.
 
-- Encode contract types
-- Fit a linear model
-- Read residuals
+## Reading the data · 100,000 yellow taxi trips
 
-## Reading the data · Subscription profiles
+- pickup and dropoff record local times. Subtract them to get minutes.
+- miles measures recorded distance. rate identifies the tariff. The zone IDs locate the start and end.
+- fare is the meter amount in dollars before extras. A driver’s total receipts include other charges.
 
-- tenure_months and monthly_charges describe the account. contract_type and tech_support describe service choices.
-- annual_revenue is the target. Neither churn nor total_charges enters the model.
+[NYC Taxi and Limousine Commission, yellow trips](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page) · [January 2024 Parquet](https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-01.parquet). We sampled 100,000 January pickups without replacement with seed 42, selected seven fields, renamed them and sorted by pickup time.
 
 ## Worked example
 
-![Which way did the estimate miss? ₹8,000 · ₹7,500 · +₹500](images/worked-example.svg)
-
-A positive residual means the model estimated too little. Find a point above the diagonal in the plot below.
+![$7.04 · $0.62 · $6.42](images/worked-example.svg)
 
 ## How it works
 
 ```mermaid
 flowchart LR
-    A["Account profile"] --> B["Linear fit"] --> C["Estimated revenue"] --> D["Residuals"]
+    A["Filter standard rides"] --> B["Split by pickup date"] --> C["Fit distance and time"] --> D["Compare median baseline"] --> E["Inspect residuals"]
 ```
 
-### Does the model miss a pattern?
+### Does a longer trip cost more?
 
-![Does the model miss a pattern?](images/example-1.png)
+![Does a longer trip cost more?](images/example-1.png)
 
-Look for a curve or widening spread. Either pattern suggests the errors vary across spending levels.
+At a given distance you can see several fares. Time spent moving slowly may help explain that spread.
+
+### Where does the estimate fall short?
+
+![Where does the estimate fall short?](images/example-2.png)
+
+Above zero, the model estimated too little. Investigate extreme points before assuming the fare was wrong.
 
 ## Takeaway
 
-Report error in the same units as revenue. Inspect the largest underestimates before setting budgets. A dated follow-up sample is needed to test future forecasts.
+On 21,262 later rides, distance and time together beat the earlier median. Actual ride duration is only available after drop-off. Use this for reviewing fares. A pre-trip estimate needs a separate test using planned routes.
 
 ## Try it yourself
 
-1. Compare median and mean baselines.
-2. Omit monthly charges.
-3. Check errors by contract type.
+1. Compare a distance-only model using an earlier validation week.
+2. Calculate MAE by pickup zone.
+3. Inspect the five largest absolute errors.

@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="282" viewBox="0 0 1080 282" font-family="Arial, sans-serif">
 <rect width="1080" height="282" rx="18" fill="#102a43"/>
-<text x="30" y="48" font-size="30" font-weight="700" fill="white">What does a churn alert cost?</text>
+<text x="30" y="48" font-size="30" font-weight="700" fill="white">Does a fixed score guarantee a fixed workload?</text>
 <rect x="26" y="75" width="330" height="180" rx="12" fill="#e1f2ff"/>
-<text x="46" y="116" font-size="21" font-weight="700" fill="#23465c">Call list</text>
-<text x="46" y="177" font-size="32" font-weight="700" fill="#102a43">10 alerts</text>
-<text x="46" y="226" font-size="20" font-weight="400" fill="#102a43">Predicted churn</text>
+<text x="46" y="116" font-size="21" font-weight="700" fill="#23465c">Validation</text>
+<text x="46" y="177" font-size="32" font-weight="700" fill="#102a43">4.0%</text>
+<text x="46" y="226" font-size="20" font-weight="400" fill="#102a43">Flagged for a call</text>
 <rect x="374" y="75" width="330" height="180" rx="12" fill="#fff1d2"/>
-<text x="394" y="116" font-size="21" font-weight="700" fill="#23465c">Confirmed</text>
-<text x="394" y="177" font-size="32" font-weight="700" fill="#102a43">6 left</text>
-<text x="394" y="226" font-size="20" font-weight="400" fill="#102a43">4 false alarms</text>
+<text x="394" y="116" font-size="21" font-weight="700" fill="#23465c">Capacity</text>
+<text x="394" y="177" font-size="32" font-weight="700" fill="#102a43">20%</text>
+<text x="394" y="226" font-size="20" font-weight="400" fill="#102a43">Maximum share</text>
 <rect x="722" y="75" width="330" height="180" rx="12" fill="#ccf6e9"/>
-<text x="742" y="116" font-size="21" font-weight="700" fill="#23465c">Precision</text>
-<text x="742" y="177" font-size="32" font-weight="700" fill="#102a43">60%</text>
-<text x="742" y="226" font-size="20" font-weight="400" fill="#102a43">6 ÷ 10</text>
+<text x="742" y="116" font-size="21" font-weight="700" fill="#23465c">Later records</text>
+<text x="742" y="177" font-size="32" font-weight="700" fill="#102a43">25.2%</text>
+<text x="742" y="226" font-size="20" font-weight="400" fill="#102a43">Flagged at same cutoff</text>
 </svg>

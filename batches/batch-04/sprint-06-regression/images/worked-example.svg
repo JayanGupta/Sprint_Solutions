@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="282" viewBox="0 0 1080 282" font-family="Arial, sans-serif">
 <rect width="1080" height="282" rx="18" fill="#102a43"/>
-<text x="30" y="48" font-size="30" font-weight="700" fill="white">Which way did the estimate miss?</text>
+<text x="30" y="48" font-size="30" font-weight="700" fill="white">How big is a typical miss?</text>
 <rect x="26" y="75" width="330" height="180" rx="12" fill="#e1f2ff"/>
-<text x="46" y="116" font-size="21" font-weight="700" fill="#23465c">Actual revenue</text>
-<text x="46" y="177" font-size="32" font-weight="700" fill="#102a43">₹8,000</text>
-<text x="46" y="226" font-size="20" font-weight="400" fill="#102a43">Observed</text>
+<text x="46" y="116" font-size="21" font-weight="700" fill="#23465c">Median rule</text>
+<text x="46" y="177" font-size="32" font-weight="700" fill="#102a43">$7.04</text>
+<text x="46" y="226" font-size="20" font-weight="400" fill="#102a43">Mean absolute error</text>
 <rect x="374" y="75" width="330" height="180" rx="12" fill="#fff1d2"/>
-<text x="394" y="116" font-size="21" font-weight="700" fill="#23465c">Prediction</text>
-<text x="394" y="177" font-size="32" font-weight="700" fill="#102a43">₹7,500</text>
-<text x="394" y="226" font-size="20" font-weight="400" fill="#102a43">Estimated</text>
+<text x="394" y="116" font-size="21" font-weight="700" fill="#23465c">Linear model</text>
+<text x="394" y="177" font-size="32" font-weight="700" fill="#102a43">$0.62</text>
+<text x="394" y="226" font-size="20" font-weight="400" fill="#102a43">Mean absolute error</text>
 <rect x="722" y="75" width="330" height="180" rx="12" fill="#ccf6e9"/>
-<text x="742" y="116" font-size="21" font-weight="700" fill="#23465c">Residual</text>
-<text x="742" y="177" font-size="32" font-weight="700" fill="#102a43">+₹500</text>
-<text x="742" y="226" font-size="20" font-weight="400" fill="#102a43">Actual − predicted</text>
+<text x="742" y="116" font-size="21" font-weight="700" fill="#23465c">Difference</text>
+<text x="742" y="177" font-size="32" font-weight="700" fill="#102a43">$6.42</text>
+<text x="742" y="226" font-size="20" font-weight="400" fill="#102a43">Lower error per ride</text>
 </svg>

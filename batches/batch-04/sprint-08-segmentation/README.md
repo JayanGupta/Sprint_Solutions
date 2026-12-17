@@ -1,59 +1,56 @@
 [Batch 04](../../../README.md#batch-04) · Sprint 08
 
-# Customer segmentation for a store
+# Customer segmentation from invoices
 
-![Python](https://img.shields.io/badge/Python-16566B) ![scikit-learn](https://img.shields.io/badge/scikit--learn-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-08-segmentation/Sprint_8_Solution.ipynb)
+![Python](https://img.shields.io/badge/Python-16566B) ![K-means](https://img.shields.io/badge/K--means-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-08-segmentation/Sprint_8_Solution.ipynb)
 
-Which groups of shoppers need different marketing offers? Use behaviour to find groups without a target label.
+Which customers might respond to a reminder? Build recency, frequency and monetary value (RFM) from the retailer’s invoices before trying four groups.
 
-[Open the worked solution](Sprint_8_Solution.ipynb) · [Explore the dataset](data/customer_reviews_segments.csv)
+[Open the solution](Sprint_8_Solution.ipynb) · [Data folder](data/)
 
-## Getting started
+### Before you start
 
-Open [the data folder](data/), select [customer_reviews_segments.csv](data/customer_reviews_segments.csv) and choose **Download raw file**. In Colab, use **Files → Upload**, then **Runtime → Run all**. For local use, put the file beside the notebook. Keep its original name.
+[Download **retail.zip**](https://raw.githubusercontent.com/JayanGupta/Sprint_Solutions/main/batches/batch-04/sprint-08-segmentation/data/retail.zip) from this sprint’s data folder. Keep the exact name. Leave the ZIP compressed.
 
-## What you will learn
+In Colab, open **Files → Upload**, choose **retail.zip**, then **Runtime → Run all**. Upload again after resetting the runtime. In VS Code or Jupyter, place the file beside this notebook.
 
-- Scale three behaviours
-- Compare cluster counts
-- Explain customer groups
+## Reading the data · 1,067,371 retail lines
 
-## Reading the data · Customer RFM profiles
+- invoice identifies an order. item and description identify a product. An invoice can span many rows.
+- date gives the transaction time. quantity times price gives the line value in pounds.
+- customer links repeat orders. country describes the customer market. Missing IDs cannot be assigned to a buyer.
 
-- customer_id identifies a shopper. recency_days counts days since purchase.
-- frequency_orders measures repeat purchases and monetary_spend totals spend. Review text stays out of clustering.
+Chen, D. (2012), [Online Retail II](https://doi.org/10.24432/C5CG6D), UCI Machine Learning Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Both workbook sheets were stacked with shorter headers in one zipped CSV. They overlap in December 2010. Removing identical rows may also remove genuine repeats.
 
 ## Worked example
 
-![Read one shopper’s RFM profile 4 days · 6 orders · ₹9,000](images/worked-example.svg)
-
-Recent buyers have small recency values. Compare each measure with the rest of the store before assigning a label.
+![4 days ago · A, A, B · £8 + £7 + £5](images/worked-example.svg)
 
 ## How it works
 
 ```mermaid
 flowchart LR
-    A["RFM features"] --> B["Standardize"] --> C["Elbow and silhouette"] --> D["Centroids"] --> E["Offers"]
+    A["Invoice lines"] --> B["Remove cancellations and repeated rows"] --> C["Group by customer"] --> D["Log and scale"] --> E["Fit K-means"] --> F["Compare medians"]
 ```
 
-### Where do the gains slow down?
+### Where does the curve bend?
 
-![Where do the gains slow down?](images/example-1.png)
+![Where does the curve bend?](images/example-1.png)
 
-We will use the strongest sampled silhouette score. This is a starting point for discussing whether the groups are useful.
+We will try four groups because the team can run four offers. The bend is a guide, not proof of a unique answer.
 
-### Where are the cluster centres?
+### Can we see the groups?
 
-![Where are the cluster centres?](images/example-2.png)
+![Can we see the groups?](images/example-2.png)
 
-Overlap in this view is possible because the model also considers order frequency.
+Overlapping points can belong to different groups because the model also considers order frequency.
 
 ## Takeaway
 
-Consider a reminder for shoppers absent the longest and early access for frequent shoppers. Compare each idea with a control group before rolling it out.
+The 5,878 identified buyers include a segment with a median of 13 orders and another with just one. Removing cancellations and returns measures gross purchasing activity. Check net sales separately before offering discounts.
 
 ## Try it yourself
 
-1. Plot frequency against spend.
-2. Compare four clusters.
-3. Write a short offer for the most recent group.
+1. Recalculate spending with refunds included.
+2. Compare three and five clusters.
+3. How do the profiles change with only the latest year?

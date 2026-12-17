@@ -1,53 +1,56 @@
 [Batch 04](../../../README.md#batch-04) · Sprint 07
 
-# Who might leave a telecom service?
+# Bank marketing and term deposits
 
-![Python](https://img.shields.io/badge/Python-16566B) ![scikit-learn](https://img.shields.io/badge/scikit--learn-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-07-classification/Sprint_7_Solution.ipynb)
+![Python](https://img.shields.io/badge/Python-16566B) ![Logistic regression](https://img.shields.io/badge/Logistic%20regression-16566B) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JayanGupta/Sprint_Solutions/blob/main/batches/batch-04/sprint-07-classification/Sprint_7_Solution.ipynb)
 
-A retention team can make only a limited number of calls. Find subscribers who may need attention.
+Who is likely to subscribe to a term deposit? Select a cutoff using a 20% call budget and check whether that budget holds later.
 
-[Open the worked solution](Sprint_7_Solution.ipynb) · [Explore the dataset](data/Telco-Customer-Churn.csv)
+[Open the solution](Sprint_7_Solution.ipynb) · [Data folder](data/)
 
-## Getting started
+### Before you start
 
-Open [the data folder](data/), select [Telco-Customer-Churn.csv](data/Telco-Customer-Churn.csv) and choose **Download raw file**. In Colab, use **Files → Upload**, then **Runtime → Run all**. For local use, put the file beside the notebook. Keep its original name.
+[Download **bank_marketing.csv**](https://raw.githubusercontent.com/JayanGupta/Sprint_Solutions/main/batches/batch-04/sprint-07-classification/data/bank_marketing.csv) from this sprint’s data folder. Keep the exact name.
 
-## What you will learn
+In Colab, open **Files → Upload**, choose **bank_marketing.csv**, then **Runtime → Run all**. Upload again after resetting the runtime. In VS Code or Jupyter, place the file beside this notebook.
 
-- Prepare service details
-- Fit logistic regression
-- Balance precision and recall
+## Reading the data · 41,188 campaign records
 
-## Reading the data · Telco customer accounts
+- previous counts prior contacts and poutcome describes their outcome.
+- contact is the planned channel. housing and loan describe existing borrowing.
+- y indicates subscription. Leave out duration because it is only known once the call ends.
 
-- tenure and MonthlyCharges describe the subscription. Contract and InternetService describe the offer.
-- TechSupport and OnlineSecurity describe extras. Churn records whether a customer left.
+Moro, Cortez and Rita, [Bank Marketing](https://archive.ics.uci.edu/dataset/222/bank+marketing), UCI Machine Learning Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). All records from bank-additional-full.csv stay in source order, May 2008 through November 2010. We converted the separator to a comma.
 
 ## Worked example
 
-![What does a churn alert cost? 10 alerts · 6 left · 60%](images/worked-example.svg)
-
-Precision describes the call list. To calculate recall we also need the number of people who left without an alert.
+![4.0% · 20% · 25.2%](images/worked-example.svg)
 
 ## How it works
 
 ```mermaid
 flowchart LR
-    A["Account details"] --> B["Weighted sum"] --> C["Sigmoid score"] --> D["Call cutoff"] --> E["Confusion matrix"]
+    A["Campaign history"] --> B["Earlier 80 percent for training"] --> C["Next 10 percent for cutoff"] --> D["Last 10 percent for testing"] --> E["Review call volume"]
 ```
 
-### What does an unnecessary alert look like?
+### Would accuracy alone help?
 
-![What does an unnecessary alert look like?](images/example-1.png)
+![Would accuracy alone help?](images/example-1.png)
 
-The upper-right cell counts calls to customers who stayed. The lower-left counts missed churners.
+About 89% are no. Always guessing no would look accurate while missing every subscriber.
+
+### How many opportunities did we miss?
+
+![How many opportunities did we miss?](images/example-2.png)
+
+The lower left counts subscribers the model missed. The upper right counts calls to people who did not subscribe.
 
 ## Takeaway
 
-Match the cutoff to the number of available calls. The churn label identifies a risk group but does not establish whether a phone call prevents churn.
+The 0.10 cutoff went over budget on later records. A team with fixed capacity could rank scores and cap calls, with a rule for tied scores. Test that policy on fresh records. Historical subscriptions cannot show whether outreach caused the sale.
 
 ## Try it yourself
 
-1. Compare monthly and annual contracts.
-2. Try a 0.4 training cutoff.
-3. Count false alerts per 100 calls.
+1. Try a 10% budget on validation data.
+2. Compare the historical success rate across past outcomes.
+3. Why would using duration exaggerate performance?
